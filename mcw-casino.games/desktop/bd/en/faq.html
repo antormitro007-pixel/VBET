@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | VBET247</title>
+  <meta name="description" content="VBET247 - Asia's Most Trusted Betting and Casino Platform">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800;900&display=swap">
+  <link rel="icon" type="image/png" href="/desktop/images/favicon.png?v=3">
+  <style>
+    
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: #0e1227;
+    color: #e0e0e0;
+    font-family: 'Jost', 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+  }
+  a { color: #ffd259; text-decoration: none; }
+  a:hover { color: #fff; }
+  
+  /* ── Demobet-style Page Loader ── */
+  @keyframes spin         { to { transform: rotate(360deg); } }
+  @keyframes spin-reverse { to { transform: rotate(-360deg); } }
+  @keyframes ping         { 0%,100%{transform:scale(1);opacity:0.2} 50%{transform:scale(1.5);opacity:0.08} }
+  @keyframes pulse-logo   { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.85;transform:scale(1.04)} }
+  @keyframes loader-progress { 0%{width:0%} 60%{width:70%} 90%{width:90%} 100%{width:100%} }
+  @keyframes fade-out     { 0%{opacity:1;transform:scale(1)} 100%{opacity:0;transform:scale(0.95)} }
+  @keyframes content-in   { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+
+  #page-loader {
+    position: fixed; inset: 0; z-index: 99999;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #1b124a 0%, #0f0a2e 50%, #080518 100%);
+    transition: opacity 0.3s ease, transform 0.3s ease, filter 0.3s ease;
+  }
+  #page-loader.fading {
+    opacity: 0; transform: scale(0.95); filter: blur(2px); pointer-events: none;
+  }
+  #page-loader.hidden { display: none; }
+
+  /* Outer aura pulse */
+  .loader-aura {
+    position: absolute;
+    width: 192px; height: 192px; border-radius: 50%;
+    background: rgba(255, 210, 89, 0.05);
+    animation: ping 2s ease-in-out infinite;
+  }
+
+  /* Spinner container */
+  .loader-spinner-wrap {
+    position: relative;
+    width: 160px; height: 160px;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* Outer ring - clockwise */
+  .loader-ring-outer {
+    position: absolute;
+    width: 144px; height: 144px; border-radius: 50%;
+    border: 3px solid transparent;
+    border-top-color: #ffd259;
+    border-right-color: rgba(255, 210, 89, 0.3);
+    animation: spin 1.2s linear infinite;
+  }
+
+  /* Inner ring - counter-clockwise */
+  .loader-ring-inner {
+    position: absolute;
+    width: 128px; height: 128px; border-radius: 50%;
+    border: 2px solid transparent;
+    border-bottom-color: #ffd259;
+    border-left-color: rgba(255, 210, 89, 0.2);
+    animation: spin-reverse 1s linear infinite;
+  }
+
+  /* Center glow blob */
+  .loader-center-glow {
+    position: absolute;
+    width: 96px; height: 96px; border-radius: 50%;
+    background: rgba(255, 210, 89, 0.1);
+    filter: blur(16px);
+    animation: pulse-logo 2s ease-in-out infinite;
+  }
+
+  /* Logo circle — transparent bg */
+  .loader-logo-circle {
+    position: relative; z-index: 10;
+    width: 96px; height: 96px; border-radius: 50%;
+    background: transparent;
+    border: 1px solid rgba(255, 210, 89, 0.2);
+    display: flex; align-items: center; justify-content: center;
+    padding: 8px;
+    box-shadow: 0 0 22px rgba(255,210,89,0.5), 0 0 8px rgba(255,210,89,0.35);
+    animation: pulse-logo 2s ease-in-out infinite;
+    filter: drop-shadow(0 0 12px rgba(255, 210, 89, 0.4));
+  }
+
+  /* Brand + progress bar */
+  .loader-brand {
+    margin-top: 32px;
+    display: flex; flex-direction: column; align-items: center; gap: 12px;
+  }
+  .loader-brand-text {
+    font-size: 24px; font-weight: 900; letter-spacing: 6px; text-transform: uppercase;
+    background: linear-gradient(135deg, hsl(45,100%,70%) 0%, hsl(38,95%,52%) 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    font-family: 'Jost', sans-serif;
+  }
+  .loader-progress-wrap {
+    width: 128px; height: 4px;
+    background: rgba(255,255,255,0.1); border-radius: 999px; overflow: hidden;
+  }
+  .loader-progress-bar {
+    height: 100%; width: 0%;
+    background: linear-gradient(135deg, hsl(45,100%,70%) 0%, hsl(38,95%,52%) 100%);
+    border-radius: 999px;
+    animation: loader-progress 1.8s cubic-bezier(0.4,0,0.2,1) forwards;
+  }
+
+  /* Page content reveal */
+  #main-content { animation: content-in 0.4s ease 0.1s both; }
+
+
+  /* ── Header (demobet PublicHeader style) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    height: 56px;
+    background: linear-gradient(90deg, #1b124e 0%, #241a70 50%, #0f092e 100%);
+    border-bottom: 1px solid rgba(255,210,89,0.2);
+    box-shadow: 0 16px 40px -12px rgba(0,0,0,0.9), 0 0 0 1px rgba(66,52,164,0.35);
+    display: flex; align-items: center; padding: 0 16px; gap: 12px;
+  }
+  .site-header .menu-btn {
+    display: flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 8px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.9); font-size: 13px; font-weight: 700;
+    cursor: pointer; transition: all 0.2s;
+    text-decoration: none;
+  }
+  .site-header .menu-btn:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,210,89,0.3); color: #ffd259; }
+  .site-header .divider { width: 1px; height: 28px; background: rgba(255,255,255,0.15); flex-shrink: 0; }
+  .site-header .logo-center {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+  }
+  .site-header .logo-center a {
+    display: flex; align-items: center; height: 32px;
+    transition: transform 0.3s;
+  }
+  .site-header .logo-center a:hover { transform: scale(1.05); }
+  .site-header .logo-center svg {
+    height: 32px; width: auto;
+    filter: drop-shadow(0 0 10px rgba(255,210,89,0.25));
+  }
+  .site-header .auth-btns {
+    display: flex; align-items: center; gap: 8px; flex-shrink: 0;
+  }
+  .btn-login {
+    display: flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.85); font-size: 12px; font-weight: 700;
+    text-decoration: none; transition: all 0.2s;
+  }
+  .btn-login:hover { border-color: rgba(255,210,89,0.6); color: #fff; background: rgba(255,255,255,0.05); }
+  .btn-register {
+    display: flex; align-items: center; gap: 6px;
+    padding: 6px 14px; border-radius: 8px;
+    background: linear-gradient(135deg, hsl(45,100%,70%) 0%, hsl(38,95%,52%) 100%);
+    color: #1a0f00; font-size: 12px; font-weight: 900;
+    text-decoration: none; transition: opacity 0.2s;
+    box-shadow: 0 0 22px rgba(255,210,89,0.5);
+  }
+  .btn-register:hover { opacity: 0.9; color: #1a0f00; }
+
+  /* ── Breadcrumb Hero Banner (demobet PageLayout title section) ── */
+  .page-hero {
+    position: relative; overflow: hidden;
+    background: linear-gradient(90deg, #171041 0%, #241a70 50%, #120a32 100%);
+    padding: 40px 24px 36px;
+    border-bottom: 1px solid rgba(255,210,89,0.2);
+    box-shadow: 0 16px 40px -12px rgba(0,0,0,0.9);
+  }
+  .page-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(circle at top right, rgba(255,210,89,0.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .page-hero::after {
+    content: ''; position: absolute;
+    top: 50%; left: 25%; transform: translateY(-50%);
+    width: 256px; height: 256px; border-radius: 50%;
+    background: rgba(66,52,164,0.1); filter: blur(48px);
+    pointer-events: none;
+  }
+  .page-hero-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 10; }
+  .page-hero-breadcrumb {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 14px; font-weight: 600;
+    color: rgba(255,255,255,0.85); margin-bottom: 16px;
+  }
+  .page-hero-breadcrumb a { color: rgba(255,255,255,0.85); text-decoration: none; transition: color 0.2s; }
+  .page-hero-breadcrumb a:hover { color: #ffd259; text-decoration: underline; }
+  .page-hero-breadcrumb .crumb-sep { color: rgba(255,210,89,0.7); font-size: 16px; }
+  .page-hero-breadcrumb .crumb-current {
+    background: rgba(255,210,89,0.15); color: #ffd259;
+    padding: 2px 12px; border-radius: 999px; font-size: 13px; font-weight: 700;
+    border: 1px solid rgba(255,210,89,0.35);
+  }
+  .page-hero-title {
+    font-size: clamp(28px, 5vw, 52px); font-weight: 900; line-height: 1.2;
+    color: #fff; letter-spacing: -0.01em; margin-bottom: 12px;
+  }
+  .page-hero-bar {
+    width: 96px; height: 6px; border-radius: 999px;
+    background: linear-gradient(135deg, hsl(45,100%,70%) 0%, hsl(38,95%,52%) 100%);
+    box-shadow: 0 0 22px rgba(255,210,89,0.5);
+  }
+
+  /* ── Content Wrapper ── */
+  .page-wrapper {
+    max-width: 900px; margin: 0 auto; padding: 32px 20px 80px;
+  }
+
+  /* ── Card ── */
+  .card {
+    background: #161c35;
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(175,153,99,0.15);
+  }
+  .card h3 {
+    font-size: 15px; font-weight: 700; color: #ffd259;
+    margin-bottom: 10px;
+  }
+  .card p, .card li {
+    font-size: 13.5px; line-height: 1.75; color: rgba(255,255,255,0.82);
+  }
+  .card ul { padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+
+  /* ── VIP Table ── */
+  .vip-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px; margin: 24px 0;
+  }
+  .vip-card {
+    border-radius: 14px; padding: 22px 16px 18px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.1);
+    position: relative; overflow: hidden;
+    transition: transform 0.2s;
+  }
+  .vip-card:hover { transform: translateY(-4px); }
+  .vip-card .tier-badge {
+    width: 52px; height: 52px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px; margin: 0 auto 12px;
+  }
+  .vip-card .tier-name { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+  .vip-card .tier-desc { font-size: 11.5px; color: rgba(255,255,255,0.7); line-height: 1.5; }
+  .vip-card .tier-bonus {
+    margin-top: 12px; padding: 6px 12px;
+    border-radius: 20px; font-size: 12px; font-weight: 700;
+    display: inline-block;
+  }
+
+  /* VIP tier colors */
+  .vip-bronze { background: linear-gradient(135deg, #1e1208 0%, #2d1a0a 100%); }
+  .vip-bronze .tier-badge { background: rgba(205,127,50,0.2); }
+  .vip-bronze .tier-name { color: #cd7f32; }
+  .vip-bronze .tier-bonus { background: rgba(205,127,50,0.15); color: #cd7f32; }
+
+  .vip-silver { background: linear-gradient(135deg, #141922 0%, #1c2535 100%); }
+  .vip-silver .tier-badge { background: rgba(192,192,192,0.2); }
+  .vip-silver .tier-name { color: #c0c0c0; }
+  .vip-silver .tier-bonus { background: rgba(192,192,192,0.15); color: #c0c0c0; }
+
+  .vip-gold { background: linear-gradient(135deg, #1a1508 0%, #261e0a 100%); }
+  .vip-gold .tier-badge { background: rgba(255,210,59,0.2); }
+  .vip-gold .tier-name { color: #ffd23b; }
+  .vip-gold .tier-bonus { background: rgba(255,210,59,0.15); color: #ffd23b; }
+
+  .vip-platinum { background: linear-gradient(135deg, #0e1520 0%, #162030 100%); }
+  .vip-platinum .tier-badge { background: rgba(86,211,229,0.2); }
+  .vip-platinum .tier-name { color: #56d3e5; }
+  .vip-platinum .tier-bonus { background: rgba(86,211,229,0.15); color: #56d3e5; }
+
+  .vip-diamond { background: linear-gradient(135deg, #150d22 0%, #200f35 100%); }
+  .vip-diamond .tier-badge { background: rgba(166,98,255,0.2); }
+  .vip-diamond .tier-name { color: #a662ff; }
+  .vip-diamond .tier-bonus { background: rgba(166,98,255,0.15); color: #a662ff; }
+
+  /* ── Benefits Table ── */
+  .benefits-table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 13px; }
+  .benefits-table th {
+    background: rgba(175,153,99,0.15); color: #ffd259;
+    padding: 10px 12px; text-align: left; font-size: 12px; text-transform: uppercase;
+    border-bottom: 1px solid rgba(175,153,99,0.3);
+  }
+  .benefits-table td {
+    padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.06);
+    color: rgba(255,255,255,0.82);
+  }
+  .benefits-table tr:hover td { background: rgba(255,255,255,0.03); }
+  .check { color: #4ade80; font-size: 16px; }
+  .cross { color: #f87171; font-size: 16px; }
+
+  /* ── Footer ── */
+  .site-footer {
+    background: #070a14;
+    border-top: 1px solid rgba(175,153,99,0.2);
+    padding: 32px 20px 24px;
+    margin-top: 40px;
+  }
+  .footer-grid {
+    max-width: 860px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 24px; margin-bottom: 28px;
+  }
+  .footer-col h4 {
+    color: #ffd259; font-size: 13px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.5px;
+    margin-bottom: 14px; padding-bottom: 8px;
+    border-bottom: 1px solid rgba(175,153,99,0.2);
+  }
+  .footer-col a {
+    display: block; color: rgba(255,255,255,0.6);
+    font-size: 13px; margin-bottom: 9px;
+    transition: color 0.2s;
+  }
+  .footer-col a:hover { color: #ffd259; }
+  .footer-bottom {
+    max-width: 860px; margin: 0 auto;
+    text-align: center; font-size: 12px;
+    color: rgba(255,255,255,0.35);
+    padding-top: 16px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+
+  /* ── App Download ── */
+  .app-hero {
+    background: linear-gradient(135deg, #1b1040 0%, #0e1227 100%);
+    border-radius: 16px; padding: 32px 24px;
+    text-align: center; margin-bottom: 24px;
+    border: 1px solid rgba(175,153,99,0.2);
+  }
+  .app-hero h2 { font-size: 24px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+  .app-hero p { font-size: 14px; color: rgba(255,255,255,0.7); margin-bottom: 24px; }
+  .app-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .app-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 13px 24px; border-radius: 10px; font-size: 14px; font-weight: 700;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .app-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
+  .app-btn-android { background: linear-gradient(135deg, #4caf50, #2e7d32); color: #fff; }
+  .app-btn-ios { background: linear-gradient(135deg, #1976d2, #0d47a1); color: #fff; }
+  .app-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 24px; }
+  .app-feature { background: rgba(255,255,255,0.05); border-radius: 10px; padding: 16px; text-align: center; }
+  .app-feature .icon { font-size: 28px; margin-bottom: 8px; }
+  .app-feature p { font-size: 12.5px; color: rgba(255,255,255,0.7); }
+
+  /* ── Winner Board ── */
+  .winner-tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+  .winner-tab {
+    padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer;
+    background: rgba(255,255,255,0.07); color: rgba(255,255,255,0.7);
+    border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s;
+  }
+  .winner-tab.active, .winner-tab:hover {
+    background: rgba(175,153,99,0.2); color: #ffd259;
+    border-color: #af9963;
+  }
+  .winner-list { display: flex; flex-direction: column; gap: 10px; }
+  .winner-item {
+    display: flex; align-items: center; gap: 14px;
+    background: #161c35; border-radius: 10px;
+    padding: 12px 16px; border: 1px solid rgba(255,255,255,0.07);
+    transition: border-color 0.2s;
+  }
+  .winner-item:hover { border-color: rgba(175,153,99,0.3); }
+  .winner-rank {
+    min-width: 30px; height: 30px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 800;
+  }
+  .rank-1 { background: linear-gradient(135deg, #ffd23b, #ff9800); color: #000; }
+  .rank-2 { background: linear-gradient(135deg, #c0c0c0, #9e9e9e); color: #000; }
+  .rank-3 { background: linear-gradient(135deg, #cd7f32, #8d4a00); color: #fff; }
+  .rank-other { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.6); }
+  .winner-name { flex: 1; font-size: 14px; font-weight: 600; }
+  .winner-game { font-size: 12px; color: rgba(255,255,255,0.5); }
+  .winner-amount { font-size: 15px; font-weight: 800; color: #4ade80; }
+
+  /* FAQ accordion */
+  .faq-item { margin-bottom: 10px; }
+  .faq-q {
+    background: #161c35; border-radius: 10px;
+    padding: 14px 18px; cursor: pointer; font-size: 14px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center;
+    border: 1px solid rgba(255,255,255,0.07);
+    transition: border-color 0.2s;
+  }
+  .faq-q:hover { border-color: rgba(175,153,99,0.3); }
+  .faq-q.open { border-color: rgba(175,153,99,0.4); color: #ffd259; }
+  .faq-chevron { transition: transform 0.3s; font-style: normal; }
+  .faq-q.open .faq-chevron { transform: rotate(180deg); }
+  .faq-a {
+    display: none; padding: 14px 18px;
+    font-size: 13.5px; color: rgba(255,255,255,0.75); line-height: 1.7;
+    background: rgba(255,255,255,0.03); border-radius: 0 0 10px 10px;
+    border: 1px solid rgba(175,153,99,0.2); border-top: none;
+  }
+  .faq-a.open { display: block; }
+
+  </style>
+
+  
+  <style id="loader-override-styles">
+    /* Remove borders, spinners, and progress bars from loaders */
+    .loader-spinner,
+    .loader-ring-outer,
+    .loader-ring-inner,
+    .loader-aura,
+    .loader-center-glow,
+    .loader-progress-wrap,
+    .loader-progress-bar,
+    .loading-mask,
+    .loader-box,
+    mcd-loader-box {
+      display: none !important;
+    }
+    .loader-logo-circle {
+      border: none !important;
+      box-shadow: none !important;
+      filter: none !important;
+    }
+  </style>
+
+<!-- Custom CSS for Premium Bold Font & Golden Active State -->
+<link href="https://fonts.googleapis.com/css2?family=Contrail+One&family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* Wrapper for both categories and game list to create a golden container border */
+body mcd-game-nav-icon-inner,
+body .game-nav-icon-inner-selector {
+  display: block !important;
+  border: none !important;
+  background-color: #0b0e11 !important;
+  border-radius: 0 !important;
+  margin: 10px 4px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Ensure nav wrapper fits inside the border container without extra margins */
+body .nav-wrap {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0b0e11 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Golden border only on game card section (left, right, bottom) - NOT on category bar */
+body .nav-category + .nav-wrap,
+body #nav + .nav-wrap {
+  border-left: 2px solid #ffd600 !important;
+  border-right: 2px solid #ffd600 !important;
+  border-bottom: 2px solid #ffd600 !important;
+  position: static !important;
+}
+
+/* Category bar: NO extra border */
+body .nav-category,
+body #nav.nav-category {
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+}
+
+/* 1. Category Font Family (Contrail One), Size, and Normal Style */
+body .nav-category .btn p,
+body .nav-category p,
+body #nav p,
+body .left-menu__nav-item span,
+body .left-menu-orion__subnav p {
+  font-family: 'Contrail One', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important; /* Contrail One default weight */
+  font-size: 2.7vw !important; /* Larger text size */
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  white-space: pre-line !important; /* Render newlines \n correctly */
+  line-height: 1.1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+/* 2. Normal (Unselected) State Styles with larger button shapes */
+body .nav-category,
+body #nav {
+  display: flex !important;
+  flex-direction: row !important;
+  background-color: #0b0e11 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-bottom: 4px solid #ffd600 !important; /* Golden separator below tabs */
+  overflow-x: auto !important;
+}
+
+body .nav-category .btn,
+body .nav-category .slick-slide {
+  background-color: #11161b !important; /* Dark background */
+  background: #11161b !important;
+  border-radius: 0 !important; /* Rectangular shapes */
+  border: none !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+  margin: 0 !important;
+  padding: 4px 1px !important; /* Reduced vertical padding and side padding */
+  min-width: 19.2vw !important; /* 5 columns fit perfectly */
+  height: 17vw !important; /* Category height for 5-column layout */
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Trending (first) button — top-left corner rounded */
+body .nav-category .btn:first-child,
+body .nav-category .slick-slide:first-child {
+  border-top-left-radius: 8px !important;
+}
+
+/* Icon size and margin adjustment - larger icons */
+body .nav-category .btn span {
+  width: 9vw !important; /* Icon size for 5-column layout */
+  height: 9vw !important;
+  margin: 0 auto 0.8vw !important; /* spacing below icon */
+  background-color: #ffd600 !important;
+  display: inline-block !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  mask-size: contain !important;
+  -webkit-mask-size: contain !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-position: center !important;
+  -webkit-mask-position: center !important;
+}
+
+/* Unselected category text color (white/light grey) */
+body .nav-category .btn p,
+body .nav-category p {
+  color: #ffffff !important;
+}
+
+/* 3. Selected (Active) State Styles */
+body .nav-category .btn.slick-current,
+body .nav-category .slick-current,
+body .nav-category .btn.active {
+  background-color: #ffd600 !important; /* Golden background */
+  background: #ffd600 !important;
+  border: none !important;
+}
+
+/* Selected text color (dark black) */
+body .nav-category .slick-current p,
+body .nav-category .btn.slick-current p,
+body .nav-category .btn.active p {
+  color: #0b0e11 !important;
+}
+
+/* Selected icon color (dark black to match text) */
+body .nav-category .btn.slick-current span,
+body .nav-category .slick-current span,
+body .nav-category .btn.slick-current span.active,
+body .nav-category .slick-current span.active,
+body .nav-category .btn.active span {
+  background-color: #0b0e11 !important;
+}
+
+/* First category (Trending) has mixed case text - disabled for Contrail One which is uppercase-only, but kept for syntax consistency */
+body .nav-category .btn:first-child p,
+body .nav-category .btn:first-child.slick-current p,
+body .nav-category .btn:first-child.active p {
+  text-transform: none !important; 
+}
+
+/* Hide or modify the default active background circle/indicator if present */
+body .nav-category .slick-current:before,
+body .nav-category .slick-current:after,
+body .nav-category .btn.slick-current:before,
+body .nav-category .btn.slick-current:after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Custom CSS to make game icons in the side navigation menu larger */
+body .menu-second ul li {
+  width: 90% !important;
+  padding: 0.8vw 0 !important; /* Minimal padding */
+}
+body .menu-second ul li img {
+  width: 90% !important; /* Occupy 90% of the list item width */
+  max-height: none !important; /* Allow free scaling */
+  margin: 0 auto 0.8vw !important; /* Minimal spacing below icon */
+}
+body mcd-game-layout {
+  margin: 2px 0 !important;
+}
+
+/* ===== HEADER OVERRIDES (Premium Yellow Theme) ===== */
+body header#header {
+  background-color: #ffd600 !important; /* Yellow background */
+  background: #ffd600 !important;
+  height: 60px !important; /* Compact header height */
+  display: grid !important;
+  grid-template-columns: 48px 1fr 72px !important; /* Architectural grid layout */
+  align-items: center !important;
+  padding: 0 10px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15) !important;
+  transition: margin-left 0.3s ease, width 0.3s ease !important;
+}
+
+/* Column 1: Hamburger (48px area) */
+body header .header-left-btn-group {
+  grid-column: 1 !important;
+  width: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Ensure hamburger icon and back button are vertically centered and have a 44px touch target */
+body header .header-left-btn-group .back-btn {
+  width: 44px !important;
+  height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0b0e11 !important;
+  mask-size: 24px 24px !important;
+  -webkit-mask-size: 24px 24px !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-position: center !important;
+  -webkit-mask-position: center !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+}
+
+body header .header-left-btn-group .menu-btn {
+  width: 44px !important;
+  height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+}
+
+body header .header-left-btn-group .menu-btn ul {
+  width: 24px !important;
+  height: 16px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+
+body header .header-left-btn-group .menu-btn ul li {
+  width: 100% !important;
+  height: 2px !important;
+  background-color: #0b0e11 !important; /* Black lines for contrast */
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 1px !important;
+}
+
+/* Column 2: Logo takes remaining space, centered within available space */
+body header .logo {
+  grid-column: 2 !important;
+  justify-self: center !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 140px !important; /* Ensure logo doesn't overlap or exceed space */
+  height: 44px !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* Column 3: Login fixed width: 72px */
+body header .header-right-btn-group {
+  grid-column: 3 !important;
+  width: 72px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Header Buttons styling - 44px touch target on mobile */
+body header .header-signup-btn {
+  display: none !important; /* Hidden on mobile to avoid layout break */
+}
+
+body header .header-login-btn {
+  width: 72px !important;
+  height: 44px !important; /* Minimum touch target height 44px */
+  border-radius: 22px !important; /* Pill shape */
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(135deg, #ff1a1a 0%, #990000 100%) !important; /* Red gradient */
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2) !important;
+  transition: transform 0.1s ease, filter 0.2s ease !important;
+}
+
+/* Hover and active states */
+body header .header-login-btn:active {
+  transform: scale(0.95) !important;
+}
+
+body header .header-login-btn:hover {
+  filter: brightness(1.2) !important;
+}
+
+/* Responsive state handling when side menu is active/open (no absolute position or translate hacks) */
+body:has(.menu.active) header#header,
+body:has(.menu.show) header#header {
+  margin-left: 280px !important; /* Shifts the header cleanly to match menu drawer width */
+  width: calc(100% - 280px) !important;
+  grid-template-columns: 0px 1fr 72px !important; /* Adjust columns to collapse left side */
+  padding: 0 8px !important;
+}
+
+body:has(.menu.active) header#header .header-left-btn-group,
+body:has(.menu.show) header#header .header-left-btn-group {
+  display: none !important;
+}
+
+body:has(.menu.active) header#header .logo,
+body:has(.menu.show) header#header .logo {
+  max-width: 90px !important; /* Slightly smaller logo in collapsed state */
+  height: 32px !important;
+}
+
+body:has(.menu.active) header#header .header-login-btn,
+body:has(.menu.show) header#header .header-login-btn {
+  width: 64px !important;
+  height: 36px !important;
+  font-size: 11px !important;
+}
+/* ===== GAME CARD STYLES ===== */
+
+/* Game card list item - tighter padding */
+body .layout-brand .card1.icon.mobile ul li,
+body mcd-game-layout .card1.icon ul li {
+  padding: 3px 2px !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Game card IMAGE - bigger, rounded, with glow effect */
+body .layout-brand .card1.icon.mobile ul li a img,
+body mcd-game-layout .card1.icon ul li a img {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  border-radius: 0 !important;
+  display: block !important;
+  object-fit: cover !important;
+  box-shadow: 0 2px 12px rgba(255, 214, 0, 0.25), 0 1px 4px rgba(0,0,0,0.5) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+/* Hover glow on game cards */
+body .layout-brand .card1.icon.mobile ul li a img:hover,
+body mcd-game-layout .card1.icon ul li a img:hover {
+  transform: scale(1.04) !important;
+  box-shadow: 0 4px 20px rgba(255, 214, 0, 0.55), 0 2px 8px rgba(0,0,0,0.6) !important;
+}
+
+/* Game card NAME text - flashy golden gradient style */
+body .layout-brand .card1.icon.mobile ul li a p,
+body mcd-game-layout .card1.icon ul li a p {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 2.4vw !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  margin: 3px 0 1px !important;
+  padding: 0 2px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  background: linear-gradient(135deg, #ffd600 0%, #ffaa00 50%, #ff6f00 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  text-shadow: none !important;
+  letter-spacing: 0.01em !important;
+  text-transform: uppercase !important;
+}
+
+/* Triangle badge on card */
+body .layout-brand .card1.icon.mobile ul li > span,
+body mcd-game-layout .card1.icon ul li > span {
+  display: none !important;
+}
+</style>
+</head>
+<body>\n<!-- Custom Preloader -->
+<style>
+@keyframes vb-fill {
+    0% { stroke-dashoffset: 377; }
+    100% { stroke-dashoffset: 0; }
+}
+@keyframes vb-pulse {
+    0%, 100% { opacity: 0.6; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.05); }
+}
+</style>
+<div id="vb-preloader" style="position: fixed; inset: 0; z-index: 9999999 !important; display: flex; align-items: center; justify-content: center; background-color: #000000; transition: opacity 0.5s ease, visibility 0.5s ease; opacity: 1; visibility: visible;">
+    <div style="position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 128px; height: 128px;">
+        <!-- SVG Circular Progress Bar -->
+        
+        <!-- ভেতরে পালসিং লোগো আইকন -->
+        <img style="width: 96px; height: 96px; object-fit: contain; animation: vb-pulse 2s infinite ease-in-out; z-index: 10;" src="images/preloader-logo.png?v=3" alt="logo">
+    </div>
+</div>
+
+<script>
+    function hideLoader() {
+        const loader = document.getElementById('vb-preloader');
+        if (loader) {
+            loader.style.opacity = '0';
+            loader.style.visibility = 'hidden';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 300); 
+        }
+    }
+
+    // Hide exactly after 3 seconds, no matter what
+    window.addEventListener('load', hideLoader);
+    setTimeout(hideLoader, 800);
+</script>
+  
+<div id="page-loader">
+  <div class="loader-aura"></div>
+  <div class="loader-spinner-wrap">
+    <div class="loader-ring-outer"></div>
+    <div class="loader-ring-inner"></div>
+    <div class="loader-center-glow"></div>
+    <div class="loader-logo-circle">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="silver-face" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" /><stop offset="20%" stop-color="#F1F5F9" />
+      <stop offset="45%" stop-color="#E2E8F0" /><stop offset="50%" stop-color="#94A3B8" />
+      <stop offset="80%" stop-color="#CBD5E1" /><stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="silver-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" /><stop offset="50%" stop-color="#64748B" /><stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="gold-face" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9C4" /><stop offset="15%" stop-color="#FDD835" />
+      <stop offset="45%" stop-color="#FFB300" /><stop offset="55%" stop-color="#F57F17" />
+      <stop offset="85%" stop-color="#FFD54F" /><stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+    <linearGradient id="gold-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDE7" /><stop offset="50%" stop-color="#FF8F00" /><stop offset="100%" stop-color="#5D4037" />
+    </linearGradient>
+    <linearGradient id="gold-swoosh" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E65100" /><stop offset="30%" stop-color="#FFB300" />
+      <stop offset="50%" stop-color="#FFF9C4" /><stop offset="70%" stop-color="#FFB300" /><stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+    <filter id="blue-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComponentTransfer in="blur" result="glow1"><feFuncA type="linear" slope="2" /></feComponentTransfer>
+      <feMerge><feMergeNode in="glow1" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>.text-3d{font-family:"Jost","Impact","Arial Black",sans-serif;font-size:110px;font-weight:900;font-style:italic;letter-spacing:-0.04em;text-anchor:middle}.crown-glow{filter:drop-shadow(0px 0px 8px rgba(255,179,0,0.4))}</style>
+  <g filter="url(#blue-glow)">
+    <path d="M 45,165 Q 260,198 475,165 Q 260,183 45,165 Z" fill="#020617" stroke="#020617" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M 45,163 Q 260,196 475,163 Q 260,181 45,163 Z" fill="#5d4037" stroke="#78350F" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 45,161 Q 260,194 475,161 Q 260,179 45,161 Z" fill="url(#gold-swoosh)" stroke="url(#gold-stroke)" stroke-width="1.5" stroke-linejoin="round"/>
+    <g transform="translate(325, 12) scale(0.95)" class="crown-glow">
+      <path d="M 15,52 L 8,20 L 32,38 L 50,10 L 68,38 L 92,20 L 85,52 Q 50,56 15,52 Z" fill="#020617" stroke="#020617" stroke-width="12" stroke-linejoin="round"/>
+      <path d="M 15,56 Q 50,60 85,56 L 85,60 Q 50,64 15,60 Z" fill="#020617" stroke="#020617" stroke-width="12" stroke-linejoin="round"/>
+      <path d="M 15,50 Q 50,54 85,50 L 90,20 L 68,36 L 50,10 L 32,36 L 10,20 Z" fill="#78350F" stroke="#78350F" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 15,48 Q 50,52 85,48 L 90,18 L 68,34 L 50,8 L 32,34 L 10,18 Z" fill="url(#gold-face)" stroke="url(#gold-stroke)" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle cx="10" cy="18" r="3.5" fill="url(#gold-face)" stroke="url(#gold-stroke)" stroke-width="1"/>
+      <circle cx="50" cy="8" r="4.5" fill="url(#gold-face)" stroke="#ffffff" stroke-width="1"/>
+      <circle cx="90" cy="18" r="3.5" fill="url(#gold-face)" stroke="url(#gold-stroke)" stroke-width="1"/>
+      <path d="M 15,52 Q 50,56 85,52 L 85,56 Q 50,60 15,56 Z" fill="url(#gold-face)" stroke="url(#gold-stroke)" stroke-width="1"/>
+      <circle cx="32" cy="54" r="1.8" fill="#FFFFFF"/>
+      <circle cx="50" cy="56" r="2.2" fill="#E11D48"/>
+      <circle cx="68" cy="54" r="1.8" fill="#FFFFFF"/>
+    </g>
+    <text x="260" y="138" class="text-3d" fill="#020617" stroke="#020617" stroke-width="18" stroke-linejoin="round"><tspan>VBET247</tspan></text>
+    <text x="260" y="138" class="text-3d" transform="translate(6, 6)" fill="#040b24" stroke="#040b24" stroke-width="6" stroke-linejoin="round"><tspan>VBET247</tspan></text>
+    <text x="260" y="138" class="text-3d" transform="translate(4, 4)" fill="#0f1e4d" stroke="#0f1e4d" stroke-width="2" stroke-linejoin="round"><tspan>VBET247</tspan></text>
+    <text x="260" y="138" class="text-3d" transform="translate(2, 2)"><tspan fill="#1e3a8a">VBET</tspan><tspan fill="#78350F">247</tspan></text>
+    <text x="260" y="138" class="text-3d"><tspan fill="url(#silver-face)" stroke="url(#silver-stroke)" stroke-width="1.2" stroke-linejoin="round">VBET</tspan><tspan fill="url(#gold-face)" stroke="url(#gold-stroke)" stroke-width="1.2" stroke-linejoin="round">247</tspan></text>
+  </g>
+</svg>
+    </div>
+  </div>
+  <div class="loader-brand">
+    <span class="loader-brand-text">VBET247</span>
+    <div class="loader-progress-wrap">
+      <div class="loader-progress-bar"></div>
+    </div>
+  </div>
+</div>
+  <div id="main-content">
+    
+  <header class="site-header">
+    <a href="/desktop/" class="logo-wrap" style="text-decoration:none;">
+      <span class="logo-text">VBET247</span>
+    </a>
+    <a href="/desktop/" class="back-btn">
+      <span class="back-arrow">←</span> Back to Home
+    </a>
+  </header>
+    <div class="page-wrapper">
+      
+<h1 class="section-title">Frequently Asked Questions</h1>
+<p class="section-subtitle">Find answers to common questions about VBET247</p>
+
+<div id="faq-list">
+  
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      How do I create a VBET247 account? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">Simply click the "Sign Up" button on the homepage, fill in your username, password, phone number, and email. Verify your mobile number with the OTP sent to your phone.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      What payment methods are available? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">We support bKash, Nagad, Rocket, Dutch-Bangla Bank (DBBL), and direct bank transfers. Deposits are instant and withdrawals are processed within 5–15 minutes.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      How long do withdrawals take? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">Most withdrawal requests are processed within 5 to 15 minutes, depending on the payment method selected. During peak hours it may take up to 30 minutes.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      Are the games on VBET247 fair? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">Yes. We partner only with certified, licensed game providers who use certified RNG (Random Number Generator) technology. All results are fully random and transparent.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      How do I contact customer support? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">Our 24/7 customer support team is available via Live Chat on the website and app, Telegram bot, and email at support@vbet247.com.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      What is the minimum deposit amount? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">The minimum deposit is ৳200 BDT. There is no maximum limit. Deposits are processed instantly.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      Can I play on mobile? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">Yes! VBET247 is fully optimized for mobile browsers. You can also download our dedicated Android and iOS apps from the App Download page for the best experience.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      How do I become a VIP member? <i class="faq-chevron">▾</i>
+    </div>
+    <div class="faq-a">VIP membership is based on your cumulative monthly deposit amount. The more you deposit, the higher your tier. Tiers range from Bronze to Diamond.</div>
+  </div>
+</div>
+    </div>
+    
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>হোম</h4>
+        <a href="/desktop/">হোম</a>
+        <a href="/desktop/bd/en/vip-detail">ভিআইপি প্রোগ্রাম</a>
+        <a href="/desktop/bd/en/winner-board">বিজয়ীদের তালিকা</a>
+        <a href="/desktop/bd/en/affiliate">এফিলিয়েট</a>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <a href="/desktop/">Sports Betting</a>
+        <a href="/desktop/">Live Casino</a>
+        <a href="/desktop/">Slots</a>
+        <a href="/desktop/">Promotion</a>
+      </div>
+      <div class="footer-col">
+        <h4>দায়িত্বশীল গেমিং</h4>
+        <a href="/desktop/bd/en/responsible-gaming">দায়িত্বশীল গেমিং</a>
+        <a href="/desktop/bd/en/18plus">18+ নীতি</a>
+        <a href="/desktop/bd/en/faq">FAQ</a>
+        <a href="/desktop/bd/en/about-us">About Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Partners</h4>
+        <a href="/desktop/bd/en/affiliate">Affiliate Program</a>
+        <a href="/desktop/bd/en/partners">Partners</a>
+        <a href="/desktop/bd/en/app-download">Download App</a>
+      </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <div class="footer-shield">🛡️ <span>Best Quality Platform</span></div>
+      <p>© 2026 VBET247 কপিরাইট। সমস্ত অধিকার সংরক্ষিত।</p>
+    </div>
+  </footer>
+  </div>
+  
+<script>
+function toggleFaq(el) {
+  const isOpen = el.classList.contains('open');
+  document.querySelectorAll('.faq-q').forEach(q => q.classList.remove('open'));
+  document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('open'));
+  if (!isOpen) {
+    el.classList.add('open');
+    el.nextElementSibling.classList.add('open');
+  }
+}
+</script>
+  
+<script>
+  (function() {
+    var loader = document.getElementById('page-loader');
+    if (!loader) return;
+    // 600ms minimum show, then 300ms fade — same as demobet PageLoader.tsx
+    var fadeTimer = setTimeout(function() {
+      loader.classList.add('fading');
+      var removeTimer = setTimeout(function() {
+        loader.classList.add('hidden');
+      }, 300);
+    }, 200);
+    // safety fallback
+    setTimeout(function() {
+      loader.classList.add('fading');
+      setTimeout(function() { loader.classList.add('hidden'); }, 300);
+    }, 800);
+  })();
+</script>
+</body>
+</html>

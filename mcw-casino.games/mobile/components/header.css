@@ -1,0 +1,803 @@
+/* ============================================================
+   MCW Casino — Shared Header & Page Overrides
+   Source: mobile/components/header.css
+   Replaces inline <style> blocks in:
+     - mobile/index.html
+     - mobile/bd/en/new-register-entry.html
+     - mobile/bd/en/account-login-quick.html
+     - mobile/bd/en/promotion.html
+   ============================================================ */
+
+/* ----- SECTION 1: Intercom Suppression (15 lines) ----- */
+.intercom-lightweight-app-launcher,
+.intercom-launcher-frame,
+.intercom-dfosxs {
+  bottom: 7% !important;
+}
+
+.intercom-lightweight-app,
+.intercom-lightweight-app-launcher,
+.intercom-launcher-frame,
+.intercom-dfosxs {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* ----- SECTION 2: Loader Override (20 lines) ----- */
+/* Remove borders, spinners, and progress bars from loaders */
+.loader-spinner,
+.loader-ring-outer,
+.loader-ring-inner,
+.loader-aura,
+.loader-center-glow,
+.loader-progress-wrap,
+.loader-progress-bar,
+.loading-mask,
+.loader-box,
+mcd-loader-box,
+.page-loader {
+  display: none !important;
+}
+.loader-logo-circle {
+  border: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+/* ----- SECTION 3: Main Shared Overrides (513 lines) ----- */
+/* Wrapper for both categories and game list to create a golden container border */
+body .game-nav-icon-inner,
+body mcd-game-nav-icon-inner,
+body .game-nav-icon-inner-selector {
+  display: block !important;
+  border: none !important;
+  background-color: #0b0e11 !important;
+  border-radius: 0 !important;
+  margin: 10px 4px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Ensure nav wrapper fits inside the border container without extra margins */
+body .nav-wrap {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0b0e11 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Golden border only on game card section (left, right, bottom) - NOT on category bar */
+body .nav-category + .nav-wrap,
+body #nav + .nav-wrap {
+  border-left: 2px solid #ffd600 !important;
+  border-right: 2px solid #ffd600 !important;
+  border-bottom: 2px solid #ffd600 !important;
+  position: static !important;
+}
+
+/* Category bar: NO extra border */
+body .nav-category,
+body #nav.nav-category {
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+}
+
+/* 1. Category Font Family (Contrail One), Size, and Normal Style */
+body .nav-category .btn p,
+body .nav-category p,
+body #nav p,
+body .left-menu__nav-item span,
+body .left-menu-orion__subnav p {
+  font-family: 'Contrail One', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important; /* Contrail One default weight */
+  font-size: 2.7vw !important; /* Larger text size */
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  white-space: pre-line !important; /* Render newlines \n correctly */
+  line-height: 1.1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+/* 2. Normal (Unselected) State Styles with larger button shapes */
+body .nav-category,
+body #nav {
+  display: flex !important;
+  flex-direction: row !important;
+  background-color: #0b0e11 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-bottom: 4px solid #ffd600 !important; /* Golden separator below tabs */
+  overflow-x: auto !important;
+}
+
+body .nav-category .btn,
+body .nav-category .slick-slide {
+  background-color: #11161b !important; /* Dark background */
+  background: #11161b !important;
+  border-radius: 0 !important; /* Rectangular shapes */
+  border: none !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+  margin: 0 !important;
+  padding: 4px 1px !important; /* Reduced vertical padding and side padding */
+  min-width: 19.2vw !important; /* 5 columns fit perfectly */
+  height: 17vw !important; /* Category height for 5-column layout */
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Trending (first) button — top-left corner rounded */
+body .nav-category .btn:first-child,
+body .nav-category .slick-slide:first-child {
+  border-top-left-radius: 8px !important;
+}
+
+/* Icon size and margin adjustment - larger icons */
+body .nav-category .btn span {
+  width: 9vw !important; /* Icon size for 5-column layout */
+  height: 9vw !important;
+  margin: 0 auto 0.8vw !important; /* spacing below icon */
+  background-color: #ffd600 !important;
+  display: inline-block !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  mask-size: contain !important;
+  -webkit-mask-size: contain !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-position: center !important;
+  -webkit-mask-position: center !important;
+}
+
+/* Unselected category text color (white/light grey) */
+body .nav-category .btn p,
+body .nav-category p {
+  color: #ffffff !important;
+}
+
+/* 3. Selected (Active) State Styles */
+body .nav-category .btn.slick-current,
+body .nav-category .slick-current,
+body .nav-category .btn.active {
+  background-color: #ffd600 !important; /* Golden background */
+  background: #ffd600 !important;
+  border: none !important;
+}
+
+/* Selected text color (dark black) */
+body .nav-category .slick-current p,
+body .nav-category .btn.slick-current p,
+body .nav-category .btn.active p {
+  color: #0b0e11 !important;
+}
+
+/* Selected icon color (dark black to match text) */
+body .nav-category .btn.slick-current span,
+body .nav-category .slick-current span,
+body .nav-category .btn.slick-current span.active,
+body .nav-category .slick-current span.active,
+body .nav-category .btn.active span {
+  background-color: #0b0e11 !important;
+}
+
+/* First category (Trending) has mixed case text - disabled for Contrail One which is uppercase-only, but kept for syntax consistency */
+body .nav-category .btn:first-child p,
+body .nav-category .btn:first-child.slick-current p,
+body .nav-category .btn:first-child.active p {
+  text-transform: none !important;
+}
+
+/* Hide or modify the default active background circle/indicator if present */
+body .nav-category .slick-current:before,
+body .nav-category .slick-current:after,
+body .nav-category .btn.slick-current:before,
+body .nav-category .btn.slick-current:after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Custom CSS to make game icons in the side navigation menu larger */
+body .menu-second ul li {
+  width: 90% !important;
+  padding: 0.8vw 0 !important; /* Minimal padding */
+}
+body .menu-second ul li img {
+  width: 90% !important; /* Occupy 90% of the list item width */
+  max-height: none !important; /* Allow free scaling */
+  margin: 0 auto 0.8vw !important; /* Minimal spacing below icon */
+}
+body mcd-game-layout {
+  margin: 2px 0 !important;
+}
+
+/* ===== HEADER OVERRIDES (Premium Yellow Theme) ===== */
+body {
+  margin-top: 0 !important; /* Root cause fix for sticky header top gap */
+}
+
+body:has(.menu.active) header#header,
+body:has(.menu.show) header#header {
+  margin-left: 280px !important;
+  width: calc(100% - 280px) !important;
+  grid-template-columns: 0px 1fr 72px !important;
+  padding: 0 8px !important;
+}
+
+body:has(.menu.active) header#header .header-left-btn-group,
+body:has(.menu.show) header#header .header-left-btn-group {
+  display: none !important;
+}
+
+body:has(.menu.active) header#header .logo,
+body:has(.menu.show) header#header .logo {
+  max-width: 90px !important;
+  height: 32px !important;
+}
+
+body:has(.menu.active) header#header .header-signup-btn,
+body:has(.menu.show) header#header .header-signup-btn {
+  display: none !important;
+}
+
+body:has(.menu.active) header#header .header-login-btn,
+body:has(.menu.show) header#header .header-login-btn {
+  width: 64px !important;
+  height: 36px !important;
+  font-size: 11px !important;
+}
+
+/* Mobile Sign Up CTA Area below Banner */
+.mobile-cta-signup-container {
+  display: none;
+  padding: 12px 16px;
+  background: #0b0e11;
+  box-sizing: border-box;
+}
+
+@media (max-width: 480px) {
+  .mobile-cta-signup-container {
+    display: block;
+  }
+}
+
+.mobile-cta-signup-card {
+  background: linear-gradient(135deg, #1a222a 0%, #0d1318 100%);
+  border: 1px solid rgba(255, 214, 0, 0.15);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-cta-signup-title {
+  color: #ffd600;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mobile-cta-signup-desc {
+  color: #a3a7ac;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  margin: 0 0 14px 0;
+  line-height: 1.4;
+}
+
+.mobile-cta-signup-btn {
+  width: 100%;
+  max-width: 200px;
+  height: 44px;
+  background: linear-gradient(135deg, #ffd600 0%, #ffaa00 100%);
+  color: #0b0e11;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 22px;
+  box-shadow: 0 4px 10px rgba(255, 170, 0, 0.2);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.mobile-cta-signup-btn:active {
+  transform: scale(0.97);
+}
+
+/* ===== GAME CARD STYLES ===== */
+
+/* Game card list item - tighter padding */
+body .layout-brand .card1.icon.mobile ul li,
+body mcd-game-layout .card1.icon ul li {
+  padding: 3px 2px !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Game card IMAGE - bigger, rounded, with glow effect */
+body .layout-brand .card1.icon.mobile ul li a img,
+body mcd-game-layout .card1.icon ul li a img {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  border-radius: 0 !important;
+  display: block !important;
+  object-fit: cover !important;
+  box-shadow: 0 2px 12px rgba(255, 214, 0, 0.25), 0 1px 4px rgba(0,0,0,0.5) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+/* Hover glow on game cards */
+body .layout-brand .card1.icon.mobile ul li a img:hover,
+body mcd-game-layout .card1.icon ul li a img:hover {
+  transform: scale(1.04) !important;
+  box-shadow: 0 4px 20px rgba(255, 214, 0, 0.55), 0 2px 8px rgba(0,0,0,0.6) !important;
+}
+
+/* Game card NAME text - flashy golden gradient style */
+body .layout-brand .card1.icon.mobile ul li a p,
+body mcd-game-layout .card1.icon ul li a p {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 2.4vw !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  margin: 3px 0 1px !important;
+  padding: 0 2px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  background: linear-gradient(135deg, #ffd600 0%, #ffaa00 50%, #ff6f00 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  text-shadow: none !important;
+  letter-spacing: 0.01em !important;
+  text-transform: uppercase !important;
+}
+
+/* Triangle badge on card */
+body .layout-brand .card1.icon.mobile ul li > span,
+body mcd-game-layout .card1.icon ul li > span {
+  display: none !important;
+}
+
+/* ----- SECTION 4: Intercom Launcher Animation (240 lines) ----- */
+@keyframes intercom-lightweight-app-launcher {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes intercom-lightweight-app-gradient {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes intercom-lightweight-app-messenger {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.intercom-lightweight-app {
+  position: fixed;
+  z-index: 2147483001;
+  width: 0;
+  height: 0;
+  font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.intercom-lightweight-app-gradient {
+  position: fixed;
+  z-index: 2147483002;
+  width: 500px;
+  height: 500px;
+  bottom: 0;
+  right: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at bottom right,
+    rgba(29, 39, 54, 0.16) 0%,
+    rgba(29, 39, 54, 0) 72%);
+  animation: intercom-lightweight-app-gradient 200ms ease-out;
+}
+
+.intercom-lightweight-app-launcher {
+  position: fixed;
+  z-index: 2147483003;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none;
+  bottom: 20px;
+  right: 20px;
+  max-width: 48px;
+  width: 48px;
+  max-height: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #222843;
+  cursor: pointer;
+  box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.06), 0 2px 32px 0 rgba(0, 0, 0, 0.16);
+  transition: transform 167ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+  box-sizing: content-box;
+}
+
+.intercom-lightweight-app-launcher:hover {
+  transition: transform 250ms cubic-bezier(0.33, 0.00, 0.00, 1.00);
+  transform: scale(1.1);
+}
+
+.intercom-lightweight-app-launcher:active {
+  transform: scale(0.85);
+  transition: transform 134ms cubic-bezier(0.45, 0, 0.2, 1);
+}
+
+.intercom-lightweight-app-launcher:focus {
+  outline: none;
+}
+
+.intercom-lightweight-app-launcher-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  transition: transform 100ms linear, opacity 80ms linear;
+}
+
+.intercom-lightweight-app-launcher-icon-open {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.intercom-lightweight-app-launcher-icon-open svg {
+  width: 24px;
+  height: 24px;
+}
+
+.intercom-lightweight-app-launcher-icon-open svg path {
+  fill: rgb(255, 255, 255);
+}
+
+.intercom-lightweight-app-launcher-icon-self-serve {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.intercom-lightweight-app-launcher-icon-self-serve svg {
+  height: 44px;
+}
+
+.intercom-lightweight-app-launcher-icon-self-serve svg path {
+  fill: rgb(255, 255, 255);
+}
+
+.intercom-lightweight-app-launcher-custom-icon-open {
+  max-height: 24px;
+  max-width: 24px;
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.intercom-lightweight-app-launcher-icon-minimize {
+  opacity: 0;
+  transform: rotate(-60deg) scale(0);
+}
+
+.intercom-lightweight-app-launcher-icon-minimize svg path {
+  fill: rgb(255, 255, 255);
+}
+
+/* Extended launcher styles */
+.intercom-lightweight-app-launcher.intercom-launcher-extended {
+  width: calc(180px - 30px);
+  max-width: calc(180px - 30px);
+  height: calc(45px - 26px);
+  max-height: calc(45px - 26px);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px 16px 12px 12px !important;
+  gap: 6px;
+  background: #222843;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0px -2px 50px rgba(0, 0, 0, 0.1);
+}
+
+.intercom-lightweight-app-launcher.intercom-launcher-extended .intercom-lightweight-app-launcher-icon {
+  position: relative;
+  width: 24px;
+  height: 24px;
+}
+
+.intercom-lightweight-app-launcher-text {
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 140px;
+  opacity: 1;
+  transition: opacity 80ms linear;
+}
+
+.intercom-lightweight-app-messenger {
+  position: fixed;
+  z-index: 2147483003;
+  overflow: hidden;
+  background-color: #ffffff;
+  animation: intercom-lightweight-app-messenger 250ms cubic-bezier(0, 1, 1, 1);
+  transform-origin: bottom right;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 24px;
+}
+
+.intercom-lightweight-app-messenger-header {
+  height: 64px;
+  border-bottom: none;
+  background: #ffffff;
+}
+
+.intercom-lightweight-app-messenger-footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 80px;
+  background: #ffffff;
+  font-size: 14px;
+  line-height: 21px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.05);
+}
+
+@media print {
+  .intercom-lightweight-app {
+    display: none;
+  }
+}
+
+/* ----- SECTION 5: Hide Loaders (200 lines) ----- */
+/* Hide the loading masks, spinner, loaders */
+mcd-loader-box, .loading-mask, .rotating-pop, noscript {
+  display: none !important;
+}
+
+/* Hide the skeleton loader sub-div and force show the real menu content sub-div */
+mcd-side-menu .menu-item > div:nth-child(1) {
+  display: none !important;
+}
+mcd-side-menu .menu-item > div:nth-child(2) {
+  display: block !important;
+}
+
+/* Hide the skeleton loading list items in the side menu */
+mcd-side-menu .skeleton-item,
+mcd-side-menu [style*="display: none"] {
+  display: none !important;
+}
+
+/* Staggered entry animation for a mild, minimal, shimmering vibe */
+mcd-side-menu .menu-first .menu-top,
+mcd-side-menu .menu-first .search-box,
+mcd-side-menu .menu-first li.game-nav-item,
+mcd-side-menu .menu-first .item-box,
+mcd-side-menu .menu-first .contact-box,
+mcd-side-menu .menu-first .home-box {
+  opacity: 0 !important;
+  transform: translateY(15px) !important;
+  transition: opacity 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+}
+
+/* When the sidebar is active, trigger fade-in with staggered delays */
+mcd-side-menu .menu.active .menu-top {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.1s !important;
+}
+mcd-side-menu .menu.active .search-box {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.18s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(1) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.22s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(2) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.26s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(3) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.3s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(4) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.34s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(5) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.38s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(6) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.42s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(7) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.46s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(8) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.5s !important;
+}
+mcd-side-menu .menu.active li.game-nav-item:nth-child(9) {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.54s !important;
+}
+mcd-side-menu .menu.active .item-box {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.58s !important;
+}
+mcd-side-menu .menu.active .contact-box {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.62s !important;
+}
+mcd-side-menu .menu.active .home-box {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition-delay: 0.66s !important;
+}
+
+/* Reset menu container visibility and positions */
+mcd-side-menu .menu {
+  left: -100% !important; /* Start off-screen */
+  display: flex !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Active class slides the menu in from left */
+mcd-side-menu .menu.active {
+  left: 0 !important;
+}
+
+/* Ensure the close button is visible and formatted */
+mcd-side-menu .menu.active .btn-close {
+  display: block !important;
+  opacity: 1 !important;
+  animation: closeshow 0.6s 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both !important;
+}
+
+/* Backdrop Overlay styling with smooth fade transition */
+mcd-side-menu .menu-mask {
+  display: block !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 115 !important;
+  background-color: var(--sidenav-mask) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  backdrop-filter: blur(24px) !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out !important;
+}
+
+mcd-side-menu .menu-mask.active {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Make sure burger button is clickable pointer */
+.menu-btn {
+  cursor: pointer !important;
+}
+
+/* Make sure side menu links and vendor list items are pointers */
+mcd-side-menu a,
+mcd-side-menu li,
+mcd-side-menu .btn-close {
+  cursor: pointer !important;
+}
+
+/* --- HERO & NEXT EVENT CAROUSEL OVERRIDES --- */
+.carousel-frame-alpha__unit {
+  height: auto !important;
+  width: 100% !important;
+  flex-shrink: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.carousel-frame-alpha__track {
+  display: flex !important;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+  transform: translate3d(0, 0, 0) !important;
+  width: 100% !important;
+}
+
+.carousel-frame-alpha__shell {
+  overflow: hidden !important;
+  width: 100% !important;
+}
+
+.item-pic {
+  width: 100% !important;
+  background-size: cover !important;
+  background-position: center !important;
+  aspect-ratio: 928/372 !important; /* Standard mobile hero banner aspect ratio */
+  height: auto !important;
+}
+
+/* --- GAME GRID CONTAINER TRANSFORMS RESETS --- */
+.nav-content-inner {
+  transform: none !important;
+}
+
+/* --- FOOTER OVERLAP FIX --- */
+/* Add padding-bottom to the footer to prevent it from being obscured by the fixed bottom toolbar */
+footer, .footer, .footer__copyrights, .footer__copyrights__info {
+  padding-bottom: 80px !important;
+}

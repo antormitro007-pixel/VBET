@@ -1,0 +1,459 @@
+<html><head><base href="/desktop/">
+  <style id="loader-override-styles">
+    /* Remove borders, spinners, and progress bars from loaders */
+    .loader-spinner,
+    .loader-ring-outer,
+    .loader-ring-inner,
+    .loader-aura,
+    .loader-center-glow,
+    .loader-progress-wrap,
+    .loader-progress-bar {
+      display: none !important;
+    }
+    .loader-logo-circle {
+      border: none !important;
+      box-shadow: none !important;
+      filter: none !important;
+    }
+  </style>
+
+<!-- Custom CSS for Premium Bold Font & Golden Active State -->
+<link href="https://fonts.googleapis.com/css2?family=Contrail+One&family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* Wrapper for both categories and game list to create a golden container border */
+body mcd-game-nav-icon-inner,
+body .game-nav-icon-inner-selector {
+  display: block !important;
+  border: none !important;
+  background-color: #0b0e11 !important;
+  border-radius: 0 !important;
+  margin: 10px 4px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Ensure nav wrapper fits inside the border container without extra margins */
+body .nav-wrap {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0b0e11 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Golden border only on game card section (left, right, bottom) - NOT on category bar */
+body .nav-category + .nav-wrap,
+body #nav + .nav-wrap {
+  border-left: 2px solid #ffd600 !important;
+  border-right: 2px solid #ffd600 !important;
+  border-bottom: 2px solid #ffd600 !important;
+  position: static !important;
+}
+
+/* Category bar: NO extra border */
+body .nav-category,
+body #nav.nav-category {
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+}
+
+/* 1. Category Font Family (Contrail One), Size, and Normal Style */
+body .nav-category .btn p,
+body .nav-category p,
+body #nav p,
+body .left-menu__nav-item span,
+body .left-menu-orion__subnav p {
+  font-family: 'Contrail One', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important; /* Contrail One default weight */
+  font-size: 2.7vw !important; /* Larger text size */
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  white-space: pre-line !important; /* Render newlines \n correctly */
+  line-height: 1.1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+/* 2. Normal (Unselected) State Styles with larger button shapes */
+body .nav-category,
+body #nav {
+  display: flex !important;
+  flex-direction: row !important;
+  background-color: #0b0e11 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-bottom: 4px solid #ffd600 !important; /* Golden separator below tabs */
+  overflow-x: auto !important;
+}
+
+body .nav-category .btn,
+body .nav-category .slick-slide {
+  background-color: #11161b !important; /* Dark background */
+  background: #11161b !important;
+  border-radius: 0 !important; /* Rectangular shapes */
+  border: none !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+  margin: 0 !important;
+  padding: 4px 1px !important; /* Reduced vertical padding and side padding */
+  min-width: 19.2vw !important; /* 5 columns fit perfectly */
+  height: 17vw !important; /* Category height for 5-column layout */
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Trending (first) button — top-left corner rounded */
+body .nav-category .btn:first-child,
+body .nav-category .slick-slide:first-child {
+  border-top-left-radius: 8px !important;
+}
+
+/* Icon size and margin adjustment - larger icons */
+body .nav-category .btn span {
+  width: 9vw !important; /* Icon size for 5-column layout */
+  height: 9vw !important;
+  margin: 0 auto 0.8vw !important; /* spacing below icon */
+  background-color: #ffd600 !important;
+  display: inline-block !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  mask-size: contain !important;
+  -webkit-mask-size: contain !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-position: center !important;
+  -webkit-mask-position: center !important;
+}
+
+/* Unselected category text color (white/light grey) */
+body .nav-category .btn p,
+body .nav-category p {
+  color: #ffffff !important;
+}
+
+/* 3. Selected (Active) State Styles */
+body .nav-category .btn.slick-current,
+body .nav-category .slick-current,
+body .nav-category .btn.active {
+  background-color: #ffd600 !important; /* Golden background */
+  background: #ffd600 !important;
+  border: none !important;
+}
+
+/* Selected text color (dark black) */
+body .nav-category .slick-current p,
+body .nav-category .btn.slick-current p,
+body .nav-category .btn.active p {
+  color: #0b0e11 !important;
+}
+
+/* Selected icon color (dark black to match text) */
+body .nav-category .btn.slick-current span,
+body .nav-category .slick-current span,
+body .nav-category .btn.slick-current span.active,
+body .nav-category .slick-current span.active,
+body .nav-category .btn.active span {
+  background-color: #0b0e11 !important;
+}
+
+/* First category (Trending) has mixed case text - disabled for Contrail One which is uppercase-only, but kept for syntax consistency */
+body .nav-category .btn:first-child p,
+body .nav-category .btn:first-child.slick-current p,
+body .nav-category .btn:first-child.active p {
+  text-transform: none !important; 
+}
+
+/* Hide or modify the default active background circle/indicator if present */
+body .nav-category .slick-current:before,
+body .nav-category .slick-current:after,
+body .nav-category .btn.slick-current:before,
+body .nav-category .btn.slick-current:after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Custom CSS to make game icons in the side navigation menu larger */
+body .menu-second ul li {
+  width: 90% !important;
+  padding: 0.8vw 0 !important; /* Minimal padding */
+}
+body .menu-second ul li img {
+  width: 90% !important; /* Occupy 90% of the list item width */
+  max-height: none !important; /* Allow free scaling */
+  margin: 0 auto 0.8vw !important; /* Minimal spacing below icon */
+}
+body mcd-game-layout {
+  margin: 2px 0 !important;
+}
+
+/* ===== HEADER OVERRIDES (Premium Yellow Theme) ===== */
+body header#header {
+  background-color: #ffd600 !important; /* Yellow background */
+  background: #ffd600 !important;
+  height: 60px !important; /* Compact header height */
+  display: grid !important;
+  grid-template-columns: 48px 1fr 72px !important; /* Architectural grid layout */
+  align-items: center !important;
+  padding: 0 10px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15) !important;
+  transition: margin-left 0.3s ease, width 0.3s ease !important;
+}
+
+/* Column 1: Hamburger (48px area) */
+body header .header-left-btn-group {
+  grid-column: 1 !important;
+  width: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Ensure hamburger icon and back button are vertically centered and have a 44px touch target */
+body header .header-left-btn-group .back-btn {
+  width: 44px !important;
+  height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0b0e11 !important;
+  mask-size: 24px 24px !important;
+  -webkit-mask-size: 24px 24px !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-position: center !important;
+  -webkit-mask-position: center !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+}
+
+body header .header-left-btn-group .menu-btn {
+  width: 44px !important;
+  height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+}
+
+body header .header-left-btn-group .menu-btn ul {
+  width: 24px !important;
+  height: 16px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+
+body header .header-left-btn-group .menu-btn ul li {
+  width: 100% !important;
+  height: 2px !important;
+  background-color: #0b0e11 !important; /* Black lines for contrast */
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 1px !important;
+}
+
+/* Column 2: Logo takes remaining space, centered within available space */
+body header .logo {
+  grid-column: 2 !important;
+  justify-self: center !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 140px !important; /* Ensure logo doesn't overlap or exceed space */
+  height: 44px !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* Column 3: Login fixed width: 72px */
+body header .header-right-btn-group {
+  grid-column: 3 !important;
+  width: 72px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Header Buttons styling - 44px touch target on mobile */
+body header .header-signup-btn {
+  display: none !important; /* Hidden on mobile to avoid layout break */
+}
+
+body header .header-login-btn {
+  width: 72px !important;
+  height: 44px !important; /* Minimum touch target height 44px */
+  border-radius: 22px !important; /* Pill shape */
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(135deg, #ff1a1a 0%, #990000 100%) !important; /* Red gradient */
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2) !important;
+  transition: transform 0.1s ease, filter 0.2s ease !important;
+}
+
+/* Hover and active states */
+body header .header-login-btn:active {
+  transform: scale(0.95) !important;
+}
+
+body header .header-login-btn:hover {
+  filter: brightness(1.2) !important;
+}
+
+/* Responsive state handling when side menu is active/open (no absolute position or translate hacks) */
+body:has(.menu.active) header#header,
+body:has(.menu.show) header#header {
+  margin-left: 280px !important; /* Shifts the header cleanly to match menu drawer width */
+  width: calc(100% - 280px) !important;
+  grid-template-columns: 0px 1fr 72px !important; /* Adjust columns to collapse left side */
+  padding: 0 8px !important;
+}
+
+body:has(.menu.active) header#header .header-left-btn-group,
+body:has(.menu.show) header#header .header-left-btn-group {
+  display: none !important;
+}
+
+body:has(.menu.active) header#header .logo,
+body:has(.menu.show) header#header .logo {
+  max-width: 90px !important; /* Slightly smaller logo in collapsed state */
+  height: 32px !important;
+}
+
+body:has(.menu.active) header#header .header-login-btn,
+body:has(.menu.show) header#header .header-login-btn {
+  width: 64px !important;
+  height: 36px !important;
+  font-size: 11px !important;
+}
+/* ===== GAME CARD STYLES ===== */
+
+/* Game card list item - tighter padding */
+body .layout-brand .card1.icon.mobile ul li,
+body mcd-game-layout .card1.icon ul li {
+  padding: 3px 2px !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+/* Game card IMAGE - bigger, rounded, with glow effect */
+body .layout-brand .card1.icon.mobile ul li a img,
+body mcd-game-layout .card1.icon ul li a img {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  border-radius: 0 !important;
+  display: block !important;
+  object-fit: cover !important;
+  box-shadow: 0 2px 12px rgba(255, 214, 0, 0.25), 0 1px 4px rgba(0,0,0,0.5) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+/* Hover glow on game cards */
+body .layout-brand .card1.icon.mobile ul li a img:hover,
+body mcd-game-layout .card1.icon ul li a img:hover {
+  transform: scale(1.04) !important;
+  box-shadow: 0 4px 20px rgba(255, 214, 0, 0.55), 0 2px 8px rgba(0,0,0,0.6) !important;
+}
+
+/* Game card NAME text - flashy golden gradient style */
+body .layout-brand .card1.icon.mobile ul li a p,
+body mcd-game-layout .card1.icon ul li a p {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 2.4vw !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  margin: 3px 0 1px !important;
+  padding: 0 2px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  background: linear-gradient(135deg, #ffd600 0%, #ffaa00 50%, #ff6f00 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  text-shadow: none !important;
+  letter-spacing: 0.01em !important;
+  text-transform: uppercase !important;
+}
+
+/* Triangle badge on card */
+body .layout-brand .card1.icon.mobile ul li > span,
+body mcd-game-layout .card1.icon ul li > span {
+  display: none !important;
+}
+</style>
+</head><body>\n<!-- Custom Preloader -->
+<style>
+@keyframes vb-fill {
+    0% { stroke-dashoffset: 377; }
+    100% { stroke-dashoffset: 0; }
+}
+@keyframes vb-pulse {
+    0%, 100% { opacity: 0.6; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.05); }
+}
+</style>
+<div id="vb-preloader" style="position: fixed; inset: 0; z-index: 9999999 !important; display: flex; align-items: center; justify-content: center; background-color: #000000; transition: opacity 0.5s ease, visibility 0.5s ease; opacity: 1; visibility: visible;">
+    <div style="position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 128px; height: 128px;">
+        <!-- SVG Circular Progress Bar -->
+        
+        <!-- ভেতরে পালসিং লোগো আইকন -->
+        <img style="width: 96px; height: 96px; object-fit: contain; animation: vb-pulse 2s infinite ease-in-out; z-index: 10;" src="images/preloader-logo.png?v=3" alt="logo">
+    </div>
+</div>
+
+<script>
+    function hideLoader() {
+        const loader = document.getElementById('vb-preloader');
+        if (loader) {
+            loader.style.opacity = '0';
+            loader.style.visibility = 'hidden';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 300); 
+        }
+    }
+
+    // Hide exactly after 3 seconds, no matter what
+    window.addEventListener('load', hideLoader);
+    setTimeout(hideLoader, 800);
+</script></body></html>

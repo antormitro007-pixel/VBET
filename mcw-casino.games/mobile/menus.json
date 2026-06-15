@@ -1,0 +1,118 @@
+{
+  "extractedAt": "2026-06-11T06:34:23.333Z",
+  "targetUrl": "https://vbet247.games/mobile/bd/en",
+  "device": "mobile (iPhone 14 Pro - 390x844)",
+  "summary": {
+    "bottomToolbar": 2,
+    "headerItems": 1,
+    "navCategories": 9,
+    "sidenavCategories": 0,
+    "totalUniqueLinks": 9
+  },
+  "menus": {
+    "bottomToolbar": [
+      {
+        "label": "Sign up",
+        "href": "/mobile/bd/en/new-register-entry",
+        "icon": ""
+      },
+      {
+        "label": "Login",
+        "href": "/mobile/bd/en/account-login-quick",
+        "icon": ""
+      }
+    ],
+    "sidenavCategories": [],
+    "headerItems": [
+      {
+        "label": "24-7 CS",
+        "href": ""
+      }
+    ],
+    "navCategories": [
+      {
+        "label": "HOT",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Sports",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Casino",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Slot",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Crash",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Table",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Fishing",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Arcade",
+        "href": "",
+        "icon": ""
+      },
+      {
+        "label": "Lottery",
+        "href": "",
+        "icon": ""
+      }
+    ],
+    "allLinks": [
+      {
+        "label": "https://vbet247links.com/bn/",
+        "href": "https://vbet247links.com/bn/"
+      },
+      {
+        "label": "Sign up",
+        "href": "/mobile/bd/en/new-register-entry"
+      },
+      {
+        "label": "Login",
+        "href": "/mobile/bd/en/account-login-quick"
+      },
+      {
+        "label": "Promotions",
+        "href": "/mobile/bd/en/promotion"
+      },
+      {
+        "label": "VIP",
+        "href": "/mobile/bd/en/vip-detail"
+      },
+      {
+        "label": "Affiliates",
+        "href": "/mobile/bd/en/affiliate"
+      },
+      {
+        "label": "Partnerships",
+        "href": "/mobile/bd/en/partners"
+      },
+      {
+        "label": "Winner Board",
+        "href": "/mobile/bd/en/winner-board"
+      },
+      {
+        "label": "Home",
+        "href": "/mobile/bd/en"
+      }
+    ]
+  }
+}

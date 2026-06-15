@@ -1,0 +1,202 @@
+[
+  {
+    "sel": "DIV.menu.ng-tns-c1925362030-5.show.ng-star-inserted.active",
+    "css": ""
+  },
+  {
+    "sel": "DIV.btn-close.ng-tns-c1925362030-5",
+    "css": "mask-image: url(\"https://img.m167cw.com/mcw/h5/assets/images/icon-set/base/icon-close.svg?v=1780381908814\");"
+  },
+  {
+    "sel": "DIV.menu-first.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "DIV.menu-top.ng-tns-c1925362030-5",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "DIV.menu-header.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "VIDEO.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": ""
+  },
+  {
+    "sel": "SOURCE.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SOURCE.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "DIV.member-name.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": ""
+  },
+  {
+    "sel": "DIV.beforelogin.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": ""
+  },
+  {
+    "sel": "DIV.login-button.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.ng-tns-c1925362030-5",
+    "css": "-webkit-mask-image: url(/assets/images/icon-set/theme-icon/icon-login.svg);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "DIV.register-button.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.ng-tns-c1925362030-5",
+    "css": "-webkit-mask-image: url(/assets/images/icon-set/theme-icon/icon-register.svg);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "DIV.menu-item.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "DIV.ng-tns-c1925362030-5",
+    "css": "display: none;"
+  },
+  {
+    "sel": "UL.main-box.skeleton-item.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "SPAN.skeleton-item__icon.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "P.skeleton-item__text.ng-tns-c1925362030-5",
+    "css": ""
+  },
+  {
+    "sel": "LI.ng-tns-c1925362030-5.ng-star-inserted",
+    "css": "opacity: 1; transform: translate(0px, 0px);"
+  },
+  {
+    "sel": "A.ng-tns-c1925362030-5",
+    "css": ""
+  }
+]

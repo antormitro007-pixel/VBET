@@ -1,0 +1,65 @@
+<header id="header" class="normal-logo-left currency-bdt bg-[#ffd600] h-[60px] grid items-center px-2.5 sticky top-0 z-[1000] shadow-[0_2px_10px_rgba(0,0,0,0.15)] grid-cols-[48px_1fr_72px] min-[481px]:grid-cols-[48px_1fr_160px] w-full transition-[margin-left,width] duration-300 ease-in-out">
+  <style>
+    /* From Uiverse.io by AKAspidey01 */ 
+    #togglerLable { font-size: 8px; } /* Scaled to fit 48px header perfectly */
+    .checkboxtoggler {
+      width: 3em;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7em;
+      cursor: pointer;
+    }
+    .line-1 {
+      background: #df6447;
+      height: 0.4em;
+      border-radius: 10em;
+      transition-duration: 500ms;
+    }
+    .line-2 {
+      background: #df6447;
+      height: 0.4em;
+      border-radius: 10em;
+      transition-duration: 500ms;
+    }
+    .line-3 {
+      background: #df6447;
+      height: 0.4em;
+      border-radius: 10em;
+      transition-duration: 500ms;
+    }
+    #toggleChecker {
+      height: 3em;
+      width: 100%;
+      display: none;
+    }
+    #toggleChecker:checked + #togglerLable .checkboxtoggler .line-1 {
+      -webkit-transform: rotate(45deg) translateY(0.7em) translateX(0.7em);
+      -ms-transform: rotate(45deg) translateY(0.7em) translateX(0.7em);
+      transform: rotate(45deg) translateY(0.7em) translateX(0.7em);
+    }
+    #toggleChecker:checked + #togglerLable .checkboxtoggler .line-2 {
+      -webkit-transform: rotate(-45deg) translateY(0em) translateX(0.1em);
+      -ms-transform: rotate(-45deg) translateY(0em) translateX(0.1em);
+      transform: rotate(-45deg) translateY(0em) translateX(0.1em);
+    }
+    #toggleChecker:checked + #togglerLable .checkboxtoggler .line-3 {
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+  </style>
+  <div class="header-left-btn-group col-start-1 w-12 flex items-center justify-center m-0 p-0 box-border relative z-[9999] !visible !opacity-100 !block">
+    <input id="toggleChecker" type="checkbox">
+    <label id="togglerLable" for="toggleChecker" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 cursor-pointer">
+      <div class="checkboxtoggler menu-btn" style="display: flex !important; visibility: visible !important; opacity: 1 !important;">
+        <div class="line-1"></div>
+        <div class="line-2"></div>
+        <div class="line-3"></div>
+      </div>
+    </label>
+  </div>
+  <div class="logo col-start-2 justify-self-center w-full max-w-[140px] h-11 bg-contain bg-no-repeat bg-center shrink-0" tabindex="0" style="background-image: url(&quot;/mobile/images/logo.png&quot;);"></div>
+  <div class="header-right-btn-group col-start-3 flex items-center justify-end m-0 p-0 box-border w-full">
+    <a href="/mobile/bd/en/new-register-entry" class="header-signup-btn hidden min-[481px]:inline-flex w-[76px] h-11 rounded-[22px] font-sans font-bold text-[12px] uppercase items-center justify-center mr-2 bg-transparent text-[#0b0e11] border-2 border-[#0b0e11] box-border transition-[transform,background] duration-200 ease-in-out active:scale-95 hover:bg-[#0b0e11]/10">Sign Up</a>
+    <a href="/mobile/bd/en/account-login-quick" class="header-login-btn w-[72px] h-11 rounded-[22px] font-sans font-bold text-[13px] uppercase inline-flex items-center justify-center bg-gradient-to-br from-[#ff1a1a] to-[#990000] text-white shadow-[0_2px_5px_rgba(0,0,0,0.2)] border-none transition-[transform,filter] duration-200 ease-in-out shrink-0 active:scale-95">Login</a>
+  </div>
+</header>

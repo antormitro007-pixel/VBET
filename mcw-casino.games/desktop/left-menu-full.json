@@ -1,0 +1,1277 @@
+{
+  "timestamp": "2026-06-10T20:10:42.914Z",
+  "leftMenuEl": "mcd-left-menu-orion",
+  "categories": [
+    {
+      "text": "HOT",
+      "navcategory": "HOT",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Sports",
+      "navcategory": "Sports",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Casino",
+      "navcategory": "Casino",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Slot",
+      "navcategory": "Slot",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Crash",
+      "navcategory": "Crash",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Table",
+      "navcategory": "Table",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Fishing",
+      "navcategory": "Fishing",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Arcade",
+      "navcategory": "Arcade",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Lottery",
+      "navcategory": "Lottery",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814",
+      "hasArrow": true,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Promotions",
+      "navcategory": "",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-promotion.svg?v=1780381908814",
+      "hasArrow": false,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3"
+    },
+    {
+      "text": "Winner Board",
+      "navcategory": "",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-winner-board.svg?v=1780381908814",
+      "hasArrow": false,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "VIP",
+      "navcategory": "",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-vip.svg?v=1780381908814",
+      "hasArrow": false,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Download",
+      "navcategory": "",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-download.svg?v=1780381908814",
+      "hasArrow": false,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Affiliates",
+      "navcategory": "",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-affiliate.svg?v=1780381908814",
+      "hasArrow": false,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Partnerships",
+      "navcategory": "",
+      "maskUrl": "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-partnership.svg?v=1780381908814",
+      "hasArrow": false,
+      "className": "left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted"
+    },
+    {
+      "text": "Lucky Tamarin",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Fortune Garuda 500",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NCVIP Gates of Olympus 1000",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NCVIP Super Elements",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "FlyX",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Pocket Ace",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Aztec Gems",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "24D Spin",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NC Bountiful Birds",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Super Ace Speed Exclusive",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Fortune Ace Super Scatter",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Fortune Gems 500",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NCVIP Aviator",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Super Ace",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Fruity Bonanza",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Wild Bounty Showdown",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Boxing King",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Magic Ace WILD LOCK",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Royal Ace",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Frog Dash",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Chicken Dash 10000",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Crazy Time",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Baccarat Classic",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Mega Wheel",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Exchange",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Sportsbook",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "BTi",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SBO",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Horsebook",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CMD",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Pinnacle",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "iNsports",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "EVO",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Sexy",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PP",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "HotRoad",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "DG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "VIA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CREEDROOMZ",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "WINFINITY",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JILI",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JDB",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PP",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "FC",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RICH88",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YELLOW BAT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "FASTSPIN",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NextSpin",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "BTG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Dragoonsoft",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "P8",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "WorldMatch",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Joker",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CQ9",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NETENT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PNG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KM",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Lucky365",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YL",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MAHA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NLC",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "5G",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RELAX",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "OCTOPLAY",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "HACKSAW",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "ACEWIN",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "COMBO",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "GTF",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YGGDRASIL",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "LETSGO",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MICROSLOT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PLAYSTAR",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MMG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SPRIBE",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JILI",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PP",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JDB",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KM",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "FC",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CQ9",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RICH88",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Joker",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YL",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SMARTSOFT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RELAX",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CRASH88",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JILI",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KM",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SPRIBE",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RICH88",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JDB",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PP",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CQ9",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "WorldMatch",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PNG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NETENT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SBO",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YL",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "COOLGAME",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RELAX",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "HACKSAW",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JILI",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JDB",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "FC",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Joker",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CQ9",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Lucky365",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "SG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "P8",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YELLOW BAT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "ACEWIN",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "GTF",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JILI",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JDB",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "FC",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KA",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CQ9",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KM",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RICH88",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "NEXTSPIN",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Lucky365",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PP",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YL",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RELAX",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "HACKSAW",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "MMG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "JILI",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "KM",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Number",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "YELLOW BAT",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "Joker",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "PNG",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "CQ9",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "RICH88",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "HACKSAW",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-star-inserted"
+    },
+    {
+      "text": "24-7 CS",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-tns-c3586245117-3 talk ng-star-inserted"
+    },
+    {
+      "text": "Telegram",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-tns-c3586245117-3 telegram ng-star-inserted"
+    },
+    {
+      "text": "Facebook",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-tns-c3586245117-3 facebook-messenger ng-star-inserted"
+    },
+    {
+      "text": "Email",
+      "navcategory": "",
+      "maskUrl": "",
+      "hasArrow": false,
+      "className": "left-menu__subnav-item ng-tns-c3586245117-3 email ng-star-inserted"
+    }
+  ],
+  "subMenus": {
+    "HOT": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Sports": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Casino": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Slot": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Crash": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Table": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Fishing": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Arcade": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    },
+    "Lottery": {
+      "vendors": [],
+      "games": [],
+      "html": "<ul class=\"item-box left-menu__game-nav-box ng-tns-c3586245117-3\"><!----><!----><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"HOT\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">HOT</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Sports\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Sports</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Casino\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Casino</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Slot\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Slot</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Crash\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Crash</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Table\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Table</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Fishing\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Fishing</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted\" data-navcategory=\"Arcade\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Arcade</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><li class=\"left-menu__nav-item ng-tns-c3586245117-3 ng-star-inserted active\" data-navcategory=\"Lottery\"><i class=\"left-menu__nav-icon left-menu__color ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814&quot;);\"></i><!----><!----><span class=\"ng-tns-c3586245117-3 ng-star-inserted\">Lottery</span><!----><i class=\"left-menu__nav-arrow ng-tns-c3586245117-3 ng-star-inserted\" style=\"mask-image: url(&quot;https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814&quot;);\"></i><!----></li><!----><!----><!----><!----><!----><!----><!----><!----><!----></ul>"
+    }
+  },
+  "downloadedIcons": {
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/icon-search-type01.svg?v=1780381908814": "images/icons/icon-search-type01.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-hotgame.svg?v=1780381908814": "images/icons/icon-hotgame.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/player/kyc/accordion-arrow.svg?v=1780381908814": "images/icons/accordion-arrow.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-sport.svg?v=1780381908814": "images/icons/icon-sport.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-casino.svg?v=1780381908814": "images/icons/icon-casino.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-slot.svg?v=1780381908814": "images/icons/icon-slot.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-crash.svg?v=1780381908814": "images/icons/icon-crash.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-table.svg?v=1780381908814": "images/icons/icon-table.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-fish.svg?v=1780381908814": "images/icons/icon-fish.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-arcade.svg?v=1780381908814": "images/icons/icon-arcade.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-lottery.svg?v=1780381908814": "images/icons/icon-lottery.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-promotion.svg?v=1780381908814": "images/icons/icon-promotion.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-winner-board.svg?v=1780381908814": "images/icons/icon-winner-board.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-vip.svg?v=1780381908814": "images/icons/icon-vip.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-download.svg?v=1780381908814": "images/icons/icon-download.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-affiliate.svg?v=1780381908814": "images/icons/icon-affiliate.svg",
+    "https://img.m167cw.com/mcw/h5/assets/images/icon-set/theme-icon/icon-partnership.svg?v=1780381908814": "images/icons/icon-partnership.svg"
+  },
+  "images": []
+}

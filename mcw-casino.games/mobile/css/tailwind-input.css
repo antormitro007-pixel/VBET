@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Core global base overrides */
+body {
+  background-color: var(--surface-body, #0f121d);
+  font-family: 'Inter', sans-serif;
+}

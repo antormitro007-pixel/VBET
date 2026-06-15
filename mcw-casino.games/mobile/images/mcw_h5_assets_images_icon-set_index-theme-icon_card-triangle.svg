@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 22 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Group</title>
+    <defs>
+        <linearGradient x1="50.2347894%" y1="0.724982206%" x2="75.113717%" y2="77.5460879%" id="linearGradient-1">
+            <stop stop-color="#C9A33D" offset="0%"></stop>
+            <stop stop-color="#A56C0B" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="29.7581723%" y1="23.553719%" x2="50%" y2="40.7937294%" id="linearGradient-2">
+            <stop stop-color="#232A46" offset="0%"></stop>
+            <stop stop-color="#191E32" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group">
+            <path d="M22,16 L9.02774048,0 L18.6666667,0 C20.5073333,0 22,1.49266667 22,3.33333333 L22,16 Z" id="Fill-1" fill="url(#linearGradient-1)"></path>
+            <polygon id="Fill-3" fill="url(#linearGradient-2)" points="0 0 22 16 9.02774048 0"></polygon>
+        </g>
+    </g>
+</svg>

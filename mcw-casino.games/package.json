@@ -1,0 +1,16 @@
+{
+  "name": "mcw-casino-games-local",
+  "version": "1.0.0",
+  "description": "Local server to serve MCW casino games with redirects and rewrites",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:css": "npx tailwindcss -i ./mobile/css/tailwind-input.css -o ./mobile/css/tailwind.css"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}

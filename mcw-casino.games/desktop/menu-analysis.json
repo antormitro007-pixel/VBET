@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-06-10T20:04:44.750Z",
+  "menuSelector": "none",
+  "categories": [
+    {
+      "name": "HOT",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Sports",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Casino",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Slot",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Crash",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Table",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Fishing",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Arcade",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    },
+    {
+      "name": "Lottery",
+      "subMenuItems": [],
+      "subMenuHtml": ""
+    }
+  ],
+  "allImages": [],
+  "menuStyles": {}
+}

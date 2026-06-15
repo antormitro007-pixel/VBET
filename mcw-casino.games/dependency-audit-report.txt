@@ -1,0 +1,610 @@
+======================================================================
+  FULL DEPENDENCY AUDIT REPORT
+  Project: mcw-casino.games  |  Generated: 2026-06-15T14:22:39.211Z
+======================================================================
+
+======================================================================
+  A. ACTIVE HTML FILES REPORT
+======================================================================
+  Pages confirmed actively served by server.js or referenced by navigation.
+
+  ✅ mobile/index.html
+     Size: 212.7 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/new-register-entry.html
+     Size: 71.6 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/account-login-quick.html
+     Size: 82.9 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/promotion.html
+     Size: 128.0 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/affiliate.html
+     Size: 221.6 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/partners.html
+     Size: 249.8 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/vip-detail.html
+     Size: 215.6 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/winner-board.html
+     Size: 45.5 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/faq.html
+     Size: 44.4 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/about-us.html
+     Size: 43.0 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/app-download.html
+     Size: 43.1 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/18plus.html
+     Size: 42.6 KB   Angular: CLEAN ✓
+
+  ✅ mobile/bd/en/responsible-gaming.html
+     Size: 0.0 KB   Angular: CLEAN ✓
+
+
+----------------------------------------------------------------------
+  Server.js routes detected:
+----------------------------------------------------------------------
+  → Serves: /mobile/* → mobile/index.html (SPA fallback)
+  → Serves: /desktop/* → desktop/index.html (SPA fallback)
+  → Injects: mobile/components/header.html into all pages
+  → Proxies: /api/* → panel.buybestbd.com
+
+
+======================================================================
+  B. DUPLICATE FILES REPORT
+======================================================================
+  Files with identical MD5 hash (byte-for-byte duplicates).
+
+  Group 1: 3 duplicate(s) of mobile/assets/asset_1781114292551.html
+    Size each: 206.8 KB   Wasted: 620.5 KB
+    Keep:  mobile/assets/asset_1781114292551.html
+    ❌ DUP: mobile/assets/asset_1781114293214.html
+    ❌ DUP: mobile/assets/asset_1781114293668.html
+    ❌ DUP: mobile/assets/asset_1781114300059.html
+
+  Group 2: 48 duplicate(s) of mobile/css/asset_00ja4xqo.css
+    Size each: 58.9 KB   Wasted: 2825.9 KB
+    Keep:  mobile/css/asset_00ja4xqo.css
+    ❌ DUP: mobile/css/asset_0aqvd91p.css
+    ❌ DUP: mobile/css/asset_0mk9m6sv.css
+    ❌ DUP: mobile/css/asset_2v6khta1.css
+    ❌ DUP: mobile/css/asset_31t9rt7z.css
+    ❌ DUP: mobile/css/asset_362ffxfu.css
+    ❌ DUP: mobile/css/asset_3jec3t5k.css
+    ❌ DUP: mobile/css/asset_5f90d49o.css
+    ❌ DUP: mobile/css/asset_5o0hzk4r.css
+    ❌ DUP: mobile/css/asset_9248qv7y.css
+    ❌ DUP: mobile/css/asset_a5j64apl.css
+    ❌ DUP: mobile/css/asset_bsm1j1vx.css
+    ❌ DUP: mobile/css/asset_cbrs8twr.css
+    ❌ DUP: mobile/css/asset_esc8a80a.css
+    ❌ DUP: mobile/css/asset_f1wi0wjt.css
+    ❌ DUP: mobile/css/asset_gzw0jx13.css
+    ❌ DUP: mobile/css/asset_hhcydhmb.css
+    ❌ DUP: mobile/css/asset_hml6gc19.css
+    ❌ DUP: mobile/css/asset_i35ufneq.css
+    ❌ DUP: mobile/css/asset_in5u09hp.css
+    ❌ DUP: mobile/css/asset_iwvpxwl0.css
+    ❌ DUP: mobile/css/asset_jkzj2jih.css
+    ❌ DUP: mobile/css/asset_krl09b60.css
+    ❌ DUP: mobile/css/asset_l8wx65q4.css
+    ❌ DUP: mobile/css/asset_npzy1nxh.css
+    ❌ DUP: mobile/css/asset_omt0093e.css
+    ❌ DUP: mobile/css/asset_pcqbuckk.css
+    ❌ DUP: mobile/css/asset_pyezisze.css
+    ❌ DUP: mobile/css/asset_pyqf7h3f.css
+    ❌ DUP: mobile/css/asset_q1tramt8.css
+    ❌ DUP: mobile/css/asset_q475qzn8.css
+    ❌ DUP: mobile/css/asset_qk13ixhj.css
+    ❌ DUP: mobile/css/asset_qkokpoxp.css
+    ❌ DUP: mobile/css/asset_s279hawa.css
+    ❌ DUP: mobile/css/asset_t61vhin0.css
+    ❌ DUP: mobile/css/asset_ta5b0ked.css
+    ❌ DUP: mobile/css/asset_tfoofpwc.css
+    ❌ DUP: mobile/css/asset_tus8xwnq.css
+    ❌ DUP: mobile/css/asset_u0uvvr18.css
+    ❌ DUP: mobile/css/asset_u8cducj9.css
+    ❌ DUP: mobile/css/asset_uuln4n9c.css
+    ❌ DUP: mobile/css/asset_v3vnqdwe.css
+    ❌ DUP: mobile/css/asset_vumd3czo.css
+    ❌ DUP: mobile/css/asset_vyfi0yb8.css
+    ❌ DUP: mobile/css/asset_wdi5x9tb.css
+    ❌ DUP: mobile/css/asset_x6l0kkuf.css
+    ❌ DUP: mobile/css/asset_xl8o2vlw.css
+    ❌ DUP: mobile/css/asset_xqtj88an.css
+    ❌ DUP: mobile/css/asset_zr4ovglc.css
+
+  Group 3: 35 duplicate(s) of mobile/css/asset_0bk8djbr.css
+    Size each: 1.8 KB   Wasted: 62.9 KB
+    Keep:  mobile/css/asset_0bk8djbr.css
+    ❌ DUP: mobile/css/asset_0v9jc2qo.css
+    ❌ DUP: mobile/css/asset_3e6k653t.css
+    ❌ DUP: mobile/css/asset_5pxy4uku.css
+    ❌ DUP: mobile/css/asset_72s02ldd.css
+    ❌ DUP: mobile/css/asset_780eo2jq.css
+    ❌ DUP: mobile/css/asset_7izeghsw.css
+    ❌ DUP: mobile/css/asset_7pm44d7c.css
+    ❌ DUP: mobile/css/asset_eyrjta80.css
+    ❌ DUP: mobile/css/asset_fzoy7t65.css
+    ❌ DUP: mobile/css/asset_goerwne5.css
+    ❌ DUP: mobile/css/asset_h1mcm4rr.css
+    ❌ DUP: mobile/css/asset_hru1lssd.css
+    ❌ DUP: mobile/css/asset_hsyzmvf9.css
+    ❌ DUP: mobile/css/asset_j913smv5.css
+    ❌ DUP: mobile/css/asset_kkwowi04.css
+    ❌ DUP: mobile/css/asset_l0rmnncp.css
+    ❌ DUP: mobile/css/asset_lmvve6p7.css
+    ❌ DUP: mobile/css/asset_lq333i2w.css
+    ❌ DUP: mobile/css/asset_mdih0ird.css
+    ❌ DUP: mobile/css/asset_p70yvgzq.css
+    ❌ DUP: mobile/css/asset_q6syl6ci.css
+    ❌ DUP: mobile/css/asset_qar5vnxv.css
+    ❌ DUP: mobile/css/asset_rju2v39e.css
+    ❌ DUP: mobile/css/asset_t7ghupp7.css
+    ❌ DUP: mobile/css/asset_tmt46wyj.css
+    ❌ DUP: mobile/css/asset_twefphyt.css
+    ❌ DUP: mobile/css/asset_ux2xodly.css
+    ❌ DUP: mobile/css/asset_v72id36z.css
+    ❌ DUP: mobile/css/asset_vs9myrjz.css
+    ❌ DUP: mobile/css/asset_wks3kb4j.css
+    ❌ DUP: mobile/css/asset_wnw2kytn.css
+    ❌ DUP: mobile/css/asset_x398ymem.css
+    ❌ DUP: mobile/css/asset_ygqbdvu5.css
+    ❌ DUP: mobile/css/asset_z0u4h5mt.css
+    ❌ DUP: mobile/css/asset_znoki5bl.css
+
+  Group 4: 12 duplicate(s) of mobile/css/asset_19n5or56.css
+    Size each: 829.7 KB   Wasted: 9956.8 KB
+    Keep:  mobile/css/asset_19n5or56.css
+    ❌ DUP: mobile/css/asset_29adtw09.css
+    ❌ DUP: mobile/css/asset_3mwfarfl.css
+    ❌ DUP: mobile/css/asset_7h9bzv1y.css
+    ❌ DUP: mobile/css/asset_83io202y.css
+    ❌ DUP: mobile/css/asset_8pkp10ga.css
+    ❌ DUP: mobile/css/asset_b55t305n.css
+    ❌ DUP: mobile/css/asset_cdamx7po.css
+    ❌ DUP: mobile/css/asset_mtpwn8my.css
+    ❌ DUP: mobile/css/asset_sgq9fcqj.css
+    ❌ DUP: mobile/css/asset_sh054lhu.css
+    ❌ DUP: mobile/css/asset_twtrbv0o.css
+    ❌ DUP: mobile/css/asset_u97iyekj.css
+
+  Group 5: 3 duplicate(s) of mobile/css/asset_386697be.css
+    Size each: 5.7 KB   Wasted: 17.0 KB
+    Keep:  mobile/css/asset_386697be.css
+    ❌ DUP: mobile/css/asset_iema4dww.css
+    ❌ DUP: mobile/css/asset_j3300prs.css
+    ❌ DUP: mobile/css/asset_kfgnefqx.css
+
+  Group 6: 12 duplicate(s) of mobile/css/asset_77cwmklb.css
+    Size each: 114.6 KB   Wasted: 1375.3 KB
+    Keep:  mobile/css/asset_77cwmklb.css
+    ❌ DUP: mobile/css/asset_9zuqdjir.css
+    ❌ DUP: mobile/css/asset_c099279u.css
+    ❌ DUP: mobile/css/asset_m2w4zivh.css
+    ❌ DUP: mobile/css/asset_n08fvwla.css
+    ❌ DUP: mobile/css/asset_rc1glrd1.css
+    ❌ DUP: mobile/css/asset_tfz0ix3s.css
+    ❌ DUP: mobile/css/asset_ti2q9fzr.css
+    ❌ DUP: mobile/css/asset_vdi98zzi.css
+    ❌ DUP: mobile/css/asset_wcfekevr.css
+    ❌ DUP: mobile/css/asset_xf21qjxb.css
+    ❌ DUP: mobile/css/asset_ycaum52w.css
+    ❌ DUP: mobile/css/asset_yrsk087k.css
+
+  Group 7: 2 duplicate(s) of mobile/css/et-core-unified-3669.min.css
+    Size each: 28.3 KB   Wasted: 56.7 KB
+    Keep:  mobile/css/et-core-unified-3669.min.css
+    ❌ DUP: mobile/css/et-core-unified-11573.min.css
+    ❌ DUP: mobile/css/et-core-unified-245709.min.css
+
+  Group 8: 11 duplicate(s) of mobile/css/et-core-unified-237653.min.css
+    Size each: 13.5 KB   Wasted: 149.0 KB
+    Keep:  mobile/css/et-core-unified-237653.min.css
+    ❌ DUP: mobile/css/et-core-unified-237656.min.css
+    ❌ DUP: mobile/css/et-core-unified-237657.min.css
+    ❌ DUP: mobile/css/et-core-unified-237658.min.css
+    ❌ DUP: mobile/css/et-core-unified-237659.min.css
+    ❌ DUP: mobile/css/et-core-unified-237660.min.css
+    ❌ DUP: mobile/css/et-core-unified-237663.min.css
+    ❌ DUP: mobile/css/et-core-unified-237664.min.css
+    ❌ DUP: mobile/css/et-core-unified-238295.min.css
+    ❌ DUP: mobile/css/et-core-unified-238754.min.css
+    ❌ DUP: mobile/css/et-core-unified-242686.min.css
+    ❌ DUP: mobile/css/et-core-unified-243000.min.css
+
+  Group 9: 2 duplicate(s) of mobile/css/et-core-unified-tb-1566-tb-237673-tb-239747-deferred-237660.min.css
+    Size each: 19.2 KB   Wasted: 38.3 KB
+    Keep:  mobile/css/et-core-unified-tb-1566-tb-237673-tb-239747-deferred-237660.min.css
+    ❌ DUP: mobile/css/et-core-unified-tb-242693-tb-242416-tb-242715-deferred-242686.min.css
+    ❌ DUP: mobile/css/et-core-unified-tb-242694-tb-242417-tb-242716-deferred-243000.min.css
+
+  Group 10: 11 duplicate(s) of mobile/css/et-divi-dynamic-tb-23-tb-237110-tb-237755-237656.css
+    Size each: 20.1 KB   Wasted: 221.4 KB
+    Keep:  mobile/css/et-divi-dynamic-tb-23-tb-237110-tb-237755-237656.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-23-tb-238595-tb-239748-238295.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-1561-tb-237667-tb-239741-237653.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-1564-tb-237670-tb-239744-237657.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-1565-tb-237672-tb-239746-237659.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-1566-tb-237673-tb-239747-237660.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-1569-tb-237677-tb-239754-237663.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-1570-tb-237678-tb-239755-237664.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-235788-tb-237671-tb-239745-237658.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-239607-tb-238756-tb-239723-238754.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-242693-tb-242416-tb-242715-242686.css
+    ❌ DUP: mobile/css/et-divi-dynamic-tb-242694-tb-242417-tb-242716-243000.css
+
+  Group 11: 9 duplicate(s) of mobile/js/asset_0z9vvd1v.js
+    Size each: 466.0 KB   Wasted: 4194.4 KB
+    Keep:  mobile/js/asset_0z9vvd1v.js
+    ❌ DUP: mobile/js/asset_f6zi7wkx.js
+    ❌ DUP: mobile/js/asset_hurb1157.js
+    ❌ DUP: mobile/js/asset_nnzyvdhs.js
+    ❌ DUP: mobile/js/asset_ru50avdn.js
+    ❌ DUP: mobile/js/asset_szpik4m6.js
+    ❌ DUP: mobile/js/asset_tn6ur8a1.js
+    ❌ DUP: mobile/js/asset_ulbek11x.js
+    ❌ DUP: mobile/js/asset_vgapen2c.js
+    ❌ DUP: mobile/js/asset_xcrphowz.js
+
+  Group 12: 12 duplicate(s) of mobile/js/asset_1yl5y8xa.js
+    Size each: 0.3 KB   Wasted: 4.1 KB
+    Keep:  mobile/js/asset_1yl5y8xa.js
+    ❌ DUP: mobile/js/asset_38hneqi3.js
+    ❌ DUP: mobile/js/asset_5ibfdjco.js
+    ❌ DUP: mobile/js/asset_7x0xlooc.js
+    ❌ DUP: mobile/js/asset_b0507857.js
+    ❌ DUP: mobile/js/asset_c4l927m5.js
+    ❌ DUP: mobile/js/asset_hw16icjw.js
+    ❌ DUP: mobile/js/asset_ilta0939.js
+    ❌ DUP: mobile/js/asset_phgcs06e.js
+    ❌ DUP: mobile/js/asset_s400gui8.js
+    ❌ DUP: mobile/js/asset_us86qn4p.js
+    ❌ DUP: mobile/js/asset_vr46ip99.js
+    ❌ DUP: mobile/js/asset_zxtiwj3p.js
+
+  Group 13: 6 duplicate(s) of mobile/js/asset_3scpg94o.js
+    Size each: 466.1 KB   Wasted: 2796.3 KB
+    Keep:  mobile/js/asset_3scpg94o.js
+    ❌ DUP: mobile/js/asset_4r2v1isk.js
+    ❌ DUP: mobile/js/asset_6llgysy4.js
+    ❌ DUP: mobile/js/asset_ezaohlvo.js
+    ❌ DUP: mobile/js/asset_oruuxaor.js
+    ❌ DUP: mobile/js/asset_t3sghx5k.js
+    ❌ DUP: mobile/js/asset_tpe55bm0.js
+
+  Group 14: 1 duplicate(s) of mobile/js/jbl.js
+    Size each: 23.2 KB   Wasted: 23.2 KB
+    Keep:  mobile/js/jbl.js
+    ❌ DUP: mobile/js/mcw_h5_assets_js_jbl.js
+
+  Group 15: 1 duplicate(s) of mobile/js/main.7d087613ffda7273.js
+    Size each: 1802.0 KB   Wasted: 1802.0 KB
+    Keep:  mobile/js/main.7d087613ffda7273.js
+    ❌ DUP: mobile/js/mcw_h5_main.7d087613ffda7273.js
+
+  Group 16: 1 duplicate(s) of mobile/js/polyfills.9a6d7d10accdc169.js
+    Size each: 33.6 KB   Wasted: 33.6 KB
+    Keep:  mobile/js/polyfills.9a6d7d10accdc169.js
+    ❌ DUP: mobile/js/mcw_h5_polyfills.9a6d7d10accdc169.js
+
+  Group 17: 1 duplicate(s) of mobile/js/runtime.ecd68898c83600d0.js
+    Size each: 5.9 KB   Wasted: 5.9 KB
+    Keep:  mobile/js/runtime.ecd68898c83600d0.js
+    ❌ DUP: mobile/js/mcw_h5_runtime.ecd68898c83600d0.js
+
+  Total wasted disk space from duplicates: 23.62 MB MB
+
+
+======================================================================
+  C. ORPHAN HTML FILES REPORT
+======================================================================
+  HTML files NOT referenced by index.html nav or any known active page.
+
+  ⚠️  mobile/assets/asset_1781114277904.html
+     Size: 122.4 KB   Type: scraper cache / asset snapshot   Angular artifacts: 0
+
+  ⚠️  mobile/assets/asset_1781114292551.html
+     Size: 206.8 KB   Type: scraper cache / asset snapshot   Angular artifacts: 3038
+
+  ⚠️  mobile/assets/asset_1781114293214.html
+     Size: 206.8 KB   Type: scraper cache / asset snapshot   Angular artifacts: 3038
+
+  ⚠️  mobile/assets/asset_1781114293668.html
+     Size: 206.8 KB   Type: scraper cache / asset snapshot   Angular artifacts: 3038
+
+  ⚠️  mobile/assets/asset_1781114296261.html
+     Size: 124.0 KB   Type: scraper cache / asset snapshot   Angular artifacts: 0
+
+  ⚠️  mobile/assets/asset_1781114298128.html
+     Size: 173.9 KB   Type: scraper cache / asset snapshot   Angular artifacts: 0
+
+  ⚠️  mobile/assets/asset_1781114299115.html
+     Size: 26.5 KB   Type: scraper cache / asset snapshot   Angular artifacts: 0
+
+  ⚠️  mobile/assets/asset_1781114299926.html
+     Size: 24.7 KB   Type: scraper cache / asset snapshot   Angular artifacts: 0
+
+  ⚠️  mobile/assets/asset_1781114300059.html
+     Size: 206.8 KB   Type: scraper cache / asset snapshot   Angular artifacts: 3038
+
+  ⚠️  mobile/index_pretty.html
+     Size: 332.5 KB   Type: prettified snapshot of index.html   Angular artifacts: 6187
+
+  ⚠️  mobile/sidenav-raw.html
+     Size: 109.4 KB   Type: sidenav variant   Angular artifacts: 2395
+
+  ⚠️  mobile/sidenav-real.html
+     Size: 263.7 KB   Type: sidenav variant   Angular artifacts: 5644
+
+  ⚠️  mobile/sidenav-standalone.html
+     Size: 1258.5 KB   Type: sidenav variant   Angular artifacts: 2565
+
+  ⚠️  mobile/sidenav.html
+     Size: 1397.1 KB   Type: sidenav variant   Angular artifacts: 5793
+
+
+======================================================================
+  D. UNUSED CSS REPORT
+======================================================================
+  CSS files in mobile/css/ not referenced by any HTML file <link> tag.
+
+  ✅ REFERENCED CSS FILES: 56
+     Total size: 2.62 MB MB
+
+  ❌ UNREFERENCED CSS FILES: 143
+     Total wasted: 14.41 MB MB
+
+  Unreferenced CSS files (safe to delete):
+    ❌ css/asset_19n5or56.css  (829.7 KB)
+    ❌ css/asset_29adtw09.css  (829.7 KB)
+    ❌ css/asset_3mwfarfl.css  (829.7 KB)
+    ❌ css/asset_7h9bzv1y.css  (829.7 KB)
+    ❌ css/asset_83io202y.css  (829.7 KB)
+    ❌ css/asset_8pkp10ga.css  (829.7 KB)
+    ❌ css/asset_b55t305n.css  (829.7 KB)
+    ❌ css/asset_cdamx7po.css  (829.7 KB)
+    ❌ css/asset_mtpwn8my.css  (829.7 KB)
+    ❌ css/asset_sgq9fcqj.css  (829.7 KB)
+    ❌ css/asset_sh054lhu.css  (829.7 KB)
+    ❌ css/asset_twtrbv0o.css  (829.7 KB)
+    ❌ css/asset_77cwmklb.css  (114.6 KB)
+    ❌ css/asset_9zuqdjir.css  (114.6 KB)
+    ❌ css/asset_c099279u.css  (114.6 KB)
+    ❌ css/asset_m2w4zivh.css  (114.6 KB)
+    ❌ css/asset_n08fvwla.css  (114.6 KB)
+    ❌ css/asset_rc1glrd1.css  (114.6 KB)
+    ❌ css/asset_tfz0ix3s.css  (114.6 KB)
+    ❌ css/asset_ti2q9fzr.css  (114.6 KB)
+    ❌ css/asset_vdi98zzi.css  (114.6 KB)
+    ❌ css/asset_wcfekevr.css  (114.6 KB)
+    ❌ css/asset_ycaum52w.css  (114.6 KB)
+    ❌ css/asset_yrsk087k.css  (114.6 KB)
+    ❌ css/asset_00ja4xqo.css  (58.9 KB)
+    ❌ css/asset_0aqvd91p.css  (58.9 KB)
+    ❌ css/asset_0mk9m6sv.css  (58.9 KB)
+    ❌ css/asset_2v6khta1.css  (58.9 KB)
+    ❌ css/asset_31t9rt7z.css  (58.9 KB)
+    ❌ css/asset_362ffxfu.css  (58.9 KB)
+    ❌ css/asset_5f90d49o.css  (58.9 KB)
+    ❌ css/asset_5o0hzk4r.css  (58.9 KB)
+    ❌ css/asset_9248qv7y.css  (58.9 KB)
+    ❌ css/asset_a5j64apl.css  (58.9 KB)
+    ❌ css/asset_bsm1j1vx.css  (58.9 KB)
+    ❌ css/asset_cbrs8twr.css  (58.9 KB)
+    ❌ css/asset_esc8a80a.css  (58.9 KB)
+    ❌ css/asset_f1wi0wjt.css  (58.9 KB)
+    ❌ css/asset_gzw0jx13.css  (58.9 KB)
+    ❌ css/asset_hhcydhmb.css  (58.9 KB)
+    ❌ css/asset_hml6gc19.css  (58.9 KB)
+    ❌ css/asset_i35ufneq.css  (58.9 KB)
+    ❌ css/asset_in5u09hp.css  (58.9 KB)
+    ❌ css/asset_iwvpxwl0.css  (58.9 KB)
+    ❌ css/asset_jkzj2jih.css  (58.9 KB)
+    ❌ css/asset_krl09b60.css  (58.9 KB)
+    ❌ css/asset_l8wx65q4.css  (58.9 KB)
+    ❌ css/asset_npzy1nxh.css  (58.9 KB)
+    ❌ css/asset_omt0093e.css  (58.9 KB)
+    ❌ css/asset_pcqbuckk.css  (58.9 KB)
+    ❌ css/asset_pyezisze.css  (58.9 KB)
+    ❌ css/asset_pyqf7h3f.css  (58.9 KB)
+    ❌ css/asset_q1tramt8.css  (58.9 KB)
+    ❌ css/asset_q475qzn8.css  (58.9 KB)
+    ❌ css/asset_qk13ixhj.css  (58.9 KB)
+    ❌ css/asset_qkokpoxp.css  (58.9 KB)
+    ❌ css/asset_s279hawa.css  (58.9 KB)
+    ❌ css/asset_t61vhin0.css  (58.9 KB)
+    ❌ css/asset_ta5b0ked.css  (58.9 KB)
+    ❌ css/asset_tfoofpwc.css  (58.9 KB)
+    ❌ css/asset_u0uvvr18.css  (58.9 KB)
+    ❌ css/asset_u8cducj9.css  (58.9 KB)
+    ❌ css/asset_uuln4n9c.css  (58.9 KB)
+    ❌ css/asset_v3vnqdwe.css  (58.9 KB)
+    ❌ css/asset_vumd3czo.css  (58.9 KB)
+    ❌ css/asset_vyfi0yb8.css  (58.9 KB)
+    ❌ css/asset_wdi5x9tb.css  (58.9 KB)
+    ❌ css/asset_x6l0kkuf.css  (58.9 KB)
+    ❌ css/asset_xl8o2vlw.css  (58.9 KB)
+    ❌ css/asset_xqtj88an.css  (58.9 KB)
+    ❌ css/asset_zr4ovglc.css  (58.9 KB)
+    ❌ css/et-core-unified-tb-1570-tb-237678-tb-239755-deferred-237664.min.css  (20.2 KB)
+    ❌ css/et-divi-dynamic-tb-1561-tb-237667-tb-239741-237653.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-1564-tb-237670-tb-239744-237657.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-1565-tb-237672-tb-239746-237659.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-1566-tb-237673-tb-239747-237660.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-1569-tb-237677-tb-239754-237663.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-1570-tb-237678-tb-239755-237664.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-23-tb-238595-tb-239748-238295.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-235788-tb-237671-tb-239745-237658.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-239607-tb-238756-tb-239723-238754.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-242693-tb-242416-tb-242715-242686.css  (20.1 KB)
+    ❌ css/et-divi-dynamic-tb-242694-tb-242417-tb-242716-243000.css  (20.1 KB)
+    ❌ css/et-core-unified-tb-239607-tb-238756-tb-239723-deferred-238754.min.css  (20.0 KB)
+    ❌ css/et-core-unified-tb-23-tb-238595-tb-239748-deferred-238295.min.css  (19.8 KB)
+    ❌ css/et-core-unified-tb-1565-tb-237672-tb-239746-deferred-237659.min.css  (19.8 KB)
+    ❌ css/et-core-unified-tb-1569-tb-237677-tb-239754-deferred-237663.min.css  (19.8 KB)
+    ❌ css/et-core-unified-tb-235788-tb-237671-tb-239745-deferred-237658.min.css  (19.7 KB)
+    ❌ css/et-core-unified-tb-1564-tb-237670-tb-239744-deferred-237657.min.css  (19.6 KB)
+    ❌ css/et-core-unified-tb-1566-tb-237673-tb-239747-deferred-237660.min.css  (19.2 KB)
+    ❌ css/et-core-unified-tb-242693-tb-242416-tb-242715-deferred-242686.min.css  (19.2 KB)
+    ❌ css/et-core-unified-tb-242694-tb-242417-tb-242716-deferred-243000.min.css  (19.2 KB)
+    ❌ css/et-core-unified-237657.min.css  (13.5 KB)
+    ❌ css/et-core-unified-237658.min.css  (13.5 KB)
+    ❌ css/et-core-unified-237659.min.css  (13.5 KB)
+    ❌ css/et-core-unified-237660.min.css  (13.5 KB)
+    ❌ css/et-core-unified-237663.min.css  (13.5 KB)
+    ❌ css/et-core-unified-237664.min.css  (13.5 KB)
+    ❌ css/et-core-unified-238295.min.css  (13.5 KB)
+    ❌ css/et-core-unified-238754.min.css  (13.5 KB)
+    ❌ css/et-core-unified-242686.min.css  (13.5 KB)
+    ❌ css/et-core-unified-243000.min.css  (13.5 KB)
+    ❌ css/rtl.css  (12.2 KB)
+    ❌ css/asset_6680ox7k.css  (6.4 KB)
+    ❌ css/asset_386697be.css  (5.7 KB)
+    ❌ css/asset_iema4dww.css  (5.7 KB)
+    ❌ css/asset_j3300prs.css  (5.7 KB)
+    ❌ css/asset_kfgnefqx.css  (5.7 KB)
+    ❌ css/asset_0bk8djbr.css  (1.8 KB)
+    ❌ css/asset_0v9jc2qo.css  (1.8 KB)
+    ❌ css/asset_3e6k653t.css  (1.8 KB)
+    ❌ css/asset_5pxy4uku.css  (1.8 KB)
+    ❌ css/asset_72s02ldd.css  (1.8 KB)
+    ❌ css/asset_780eo2jq.css  (1.8 KB)
+    ❌ css/asset_7izeghsw.css  (1.8 KB)
+    ❌ css/asset_7pm44d7c.css  (1.8 KB)
+    ❌ css/asset_eyrjta80.css  (1.8 KB)
+    ❌ css/asset_fzoy7t65.css  (1.8 KB)
+    ❌ css/asset_goerwne5.css  (1.8 KB)
+    ❌ css/asset_h1mcm4rr.css  (1.8 KB)
+    ❌ css/asset_hru1lssd.css  (1.8 KB)
+    ❌ css/asset_hsyzmvf9.css  (1.8 KB)
+    ❌ css/asset_j913smv5.css  (1.8 KB)
+    ❌ css/asset_kkwowi04.css  (1.8 KB)
+    ❌ css/asset_lmvve6p7.css  (1.8 KB)
+    ❌ css/asset_lq333i2w.css  (1.8 KB)
+    ❌ css/asset_mdih0ird.css  (1.8 KB)
+    ❌ css/asset_p70yvgzq.css  (1.8 KB)
+    ❌ css/asset_q6syl6ci.css  (1.8 KB)
+    ❌ css/asset_qar5vnxv.css  (1.8 KB)
+    ❌ css/asset_rju2v39e.css  (1.8 KB)
+    ❌ css/asset_t7ghupp7.css  (1.8 KB)
+    ❌ css/asset_tmt46wyj.css  (1.8 KB)
+    ❌ css/asset_twefphyt.css  (1.8 KB)
+    ❌ css/asset_ux2xodly.css  (1.8 KB)
+    ❌ css/asset_v72id36z.css  (1.8 KB)
+    ❌ css/asset_vs9myrjz.css  (1.8 KB)
+    ❌ css/asset_wks3kb4j.css  (1.8 KB)
+    ❌ css/asset_wnw2kytn.css  (1.8 KB)
+    ❌ css/asset_x398ymem.css  (1.8 KB)
+    ❌ css/asset_ygqbdvu5.css  (1.8 KB)
+    ❌ css/asset_z0u4h5mt.css  (1.8 KB)
+    ❌ css/asset_znoki5bl.css  (1.8 KB)
+
+
+======================================================================
+  E. RECOMMENDED DELETION CANDIDATES
+======================================================================
+  Files confirmed safe to delete without breaking production.
+
+  [1] SIDENAV ANALYSIS
+----------------------------------------------------------------------
+  ❌ DELETE - Raw Angular scrape, 1.4MB, never served directly
+    mobile/sidenav.html  (1.4 MB)
+
+  ❌ DELETE - Another Angular snapshot, not production
+    mobile/sidenav-real.html  (270 KB)
+
+  ❌ DELETE - Self-contained dev test file, not production
+    mobile/sidenav-standalone.html  (1.3 MB)
+
+  ❌ DELETE - Partial scrape/debug file, not production
+    mobile/sidenav-raw.html  (112 KB)
+
+  ✅ PRODUCTION SIDENAV: Injected dynamically from mobile/components/header.html
+     (server.js injects header.html content into every served page)
+
+
+  [2] INDEX FILE ANALYSIS
+----------------------------------------------------------------------
+  ✅ PRODUCTION: mobile/index.html (the cleaned, served file)
+  ❌ DELETE: mobile/index_pretty.html
+     (340 KB prettified copy of old Angular snapshot - dev/debug only)
+
+
+  [3] ASSET HTML FILES ANALYSIS
+----------------------------------------------------------------------
+  These are scraper-cached page snapshots. None are served by server.js.
+
+  ❌ DELETE - Scraper cache snapshot
+    mobile/assets/asset_1781114277904.html  (122 KB)
+
+  ❌ DELETE - Scraper cache (identical to 293214 and 293668)
+    mobile/assets/asset_1781114292551.html  (207 KB)
+
+  ❌ DELETE - Exact duplicate of 292551
+    mobile/assets/asset_1781114293214.html  (207 KB)
+
+  ❌ DELETE - Exact duplicate of 292551
+    mobile/assets/asset_1781114293668.html  (207 KB)
+
+  ❌ DELETE - Scraper cache snapshot
+    mobile/assets/asset_1781114296261.html  (124 KB)
+
+  ❌ DELETE - Scraper cache snapshot
+    mobile/assets/asset_1781114298128.html  (174 KB)
+
+  ❌ DELETE - Scraper cache snapshot
+    mobile/assets/asset_1781114299115.html  ( 26 KB)
+
+  ❌ DELETE - Scraper cache snapshot
+    mobile/assets/asset_1781114299926.html  ( 25 KB)
+
+  ❌ DELETE - Exact duplicate of 292551
+    mobile/assets/asset_1781114300059.html  (207 KB)
+
+
+  [4] UNREFERENCED CSS (top 20 by size)
+----------------------------------------------------------------------
+  ❌ css/asset_19n5or56.css  (829.7 KB)
+  ❌ css/asset_29adtw09.css  (829.7 KB)
+  ❌ css/asset_3mwfarfl.css  (829.7 KB)
+  ❌ css/asset_7h9bzv1y.css  (829.7 KB)
+  ❌ css/asset_83io202y.css  (829.7 KB)
+  ❌ css/asset_8pkp10ga.css  (829.7 KB)
+  ❌ css/asset_b55t305n.css  (829.7 KB)
+  ❌ css/asset_cdamx7po.css  (829.7 KB)
+  ❌ css/asset_mtpwn8my.css  (829.7 KB)
+  ❌ css/asset_sgq9fcqj.css  (829.7 KB)
+  ❌ css/asset_sh054lhu.css  (829.7 KB)
+  ❌ css/asset_twtrbv0o.css  (829.7 KB)
+  ❌ css/asset_77cwmklb.css  (114.6 KB)
+  ❌ css/asset_9zuqdjir.css  (114.6 KB)
+  ❌ css/asset_c099279u.css  (114.6 KB)
+  ❌ css/asset_m2w4zivh.css  (114.6 KB)
+  ❌ css/asset_n08fvwla.css  (114.6 KB)
+  ❌ css/asset_rc1glrd1.css  (114.6 KB)
+  ❌ css/asset_tfz0ix3s.css  (114.6 KB)
+  ❌ css/asset_ti2q9fzr.css  (114.6 KB)
+
+
+======================================================================
+  SUMMARY TOTALS
+======================================================================
+  HTML files in project:         28
+  CSS files in project:          199
+  JS files in project:           86
+  Duplicate file groups found:   17
+  Orphaned HTML files:           14
+  Unreferenced CSS files:        143
+  Total wasted (dup files):      23.62 MB MB
+  Total wasted (unused CSS):     14.41 MB MB
+
+  ✅ Audit complete. No files were modified.
+======================================================================

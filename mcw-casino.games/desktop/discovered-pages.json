@@ -1,0 +1,14 @@
+{
+  "targetUrl": "https://mixotech.in/",
+  "crawlTime": "2026-06-10T14:17:29.853Z",
+  "totalPages": 7,
+  "pages": [
+    "https://mixotech.in/",
+    "https://mixotech.in/apis.php",
+    "https://mixotech.in/demo/",
+    "https://mixotech.in/demo/admin.php",
+    "https://mixotech.in/demo/index.php",
+    "https://mixotech.in/games.php",
+    "https://mixotech.in/index.php"
+  ]
+}
